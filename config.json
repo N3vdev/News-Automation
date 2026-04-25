@@ -1,0 +1,296 @@
+{
+  "ai_provider": "mistral",
+  "ai_api_key": "B6StVQcmAJb3RQEBrMbKbTGWbteamjZP",
+  "ai_model": "mistral-small-latest",
+
+  "excel_file": "Green_Hydrogen_Tracker.xlsx",
+  "excel_sheet_name": "Green Hydrogen Projects",
+  "excel_title": "Green Hydrogen Projects (Includes Green Hydrogen Derivatives Projects)",
+  "raw_article_file": "raw_articles.txt",
+  "log_file": "run_log.txt",
+  "max_article_text_chars": 12000,
+  "min_article_text_chars": 200,
+  "min_fallback_text_chars": 500,
+
+  
+
+  "keywords": [
+    "green hydrogen project announcement",
+    "green hydrogen plant construction",
+    "electrolyzer project commissioned",
+    "green hydrogen facility investment",
+    "green hydrogen FEED study"
+  ],
+  "max_articles_per_keyword": 5,
+  "days_back": 1,
+  "request_delay_seconds": 2,
+
+  "prompt_schema": {
+    "persona": "You are a senior green hydrogen industry analyst specializing in project intelligence.",
+    "task": "Carefully read the article below and extract every available data point about the green hydrogen project described.",
+
+    "output_instructions": [
+      "Return ONLY valid JSON with the exact keys listed in fields.",
+      "Use null for missing values — never guess or invent data.",
+      "Do not add any explanation, markdown formatting, or backticks."
+    ],
+
+    "fields": [
+      {
+        "key": "project_name",
+        "description": "Official project name. If unavailable, construct as '[Company] [Location] Green Hydrogen Project'. Never return null if a company and country are known."
+      },
+      {
+        "key": "project_website",
+        "description": "Official project or company URL if mentioned, otherwise search online for a similar project"
+      },
+      {
+        "key": "company",
+        "description": "Primary project developer/owner. Standardize names: 'bp' -> 'BP', 'shell' -> 'Shell', 'siemens energy' -> 'Siemens Energy'. Never null — use company name from article."
+      },
+      {
+        "key": "partners",
+        "description": "Comma-separated list of all named partners, co-developers, financiers, or government bodies involved. null only if truly none mentioned."
+      },
+      {
+        "key": "country",
+        "description": "Full country name where project is located. Never abbreviate (e.g. 'United States' not 'US')."
+      },
+      {
+        "key": "location",
+        "description": "Most specific location available: city, state/province, or named region. null only if completely unmentioned."
+      },
+      {
+        "key": "latitude",
+        "description": "Decimal latitude if inferable from a well-known location, otherwise null."
+      },
+      {
+        "key": "longitude",
+        "description": "Decimal longitude if inferable from a well-known location, otherwise null."
+      },
+      {
+        "key": "type",
+        "description": "One of: Full-scale / Pilot / Demo / Unspecified. Pilot = <10 MW or explicitly called pilot/test. Demo = demonstration scale. Full-scale = commercial scale."
+      },
+      {
+        "key": "total_project_cost_usd_million",
+        "description": "Total investment in USD millions as a number. Convert if given in other currencies (EUR×1.08, GBP×1.27, AUD×0.65). null if not mentioned."
+      },
+      {
+        "key": "project_status",
+        "description": "One of: Theoretical Stage / Pre-FEED / FEED / Under Construction / Operational / Decommissioned / Cancelled / Unspecified. Map: 'announced'->Theoretical Stage, 'feasibility'->Pre-FEED, 'FEED study'->FEED, 'breaking ground'/'construction started'->Under Construction, 'commissioned'/'inaugurated'->Operational."
+      },
+      {
+        "key": "announcement_quarter_year",
+        "description": "Quarter and year of first public announcement in format Q1 2024. Infer from article publication date if not stated."
+      },
+      {
+        "key": "commercial_operation_year",
+        "description": "Expected year of first commercial operations as a 4-digit integer. null if unknown."
+      },
+      {
+        "key": "production_technology",
+        "description": "One of: Green Electrolysis / Green Electrolysis + Carbon Capture / Other / Unspecified."
+      },
+      {
+        "key": "electrolyzer_capacity_mw",
+        "description": "Electrolyzer nameplate capacity in MW as a number. Convert GW to MW (x1000). null if not mentioned."
+      },
+      {
+        "key": "power_feedstock",
+        "description": "Renewable energy source(s). Use standard terms: Solar / Wind / Offshore Wind / Onshore Wind / Solar + Wind / Hydro / Nuclear / Grid. null if not mentioned."
+      },
+      {
+        "key": "green_h2_capacity_mtpa",
+        "description": "Green hydrogen production capacity in Mtpa (million tonnes per annum) as a number. Convert: kg/day / 1,000,000 / 365 = Mtpa; tonnes/day / 1,000,000 x 365; ktpa / 1000. null if not mentioned."
+      },
+      {
+        "key": "final_product",
+        "description": "Primary output product. Use: Green Hydrogen / Green Ammonia / Green Methanol / Green Steel / SAF / Green Hydrogen + Ammonia / Other. null if unclear."
+      },
+      {
+        "key": "final_product_capacity",
+        "description": "Capacity of final product as a number only (no units). null if not mentioned."
+      },
+      {
+        "key": "final_product_capacity_units",
+        "description": "Units for final product capacity: Mtpa / ktpa / tonnes/day / MW / GW / tonnes/year. null if not mentioned."
+      },
+      {
+        "key": "technology_vendor",
+        "description": "Electrolyzer or key technology supplier if named: e.g. Nel, ITM Power, Siemens Energy, ThyssenKrupp, John Cockerill, McPhy, Cummins, Plug Power, Air Products. null if not mentioned."
+      },
+      {
+        "key": "offtaker",
+        "description": "Company or entity that will purchase or use the output. null if not mentioned."
+      },
+      {
+        "key": "comments",
+        "description": "2-3 sentence summary of the most important project details not captured elsewhere: funding sources, key milestones, government support, unique technology aspects, or any notable context."
+      },
+      {
+        "key": "is_green_hydrogen_project",
+        "description": "Boolean. Set to false ONLY if the article is entirely unrelated to green hydrogen production, derivatives, or infrastructure. Otherwise always true."
+      }
+    ],
+
+    "rules": [
+      "NEVER use 'Unspecified' as a value — use null instead; the system handles nulls correctly.",
+      "If a capacity conversion was performed, document it in the comments field.",
+      "If the article mentions multiple projects, extract only the PRIMARY / most detailed one.",
+      "Company name standardization is mandatory: capitalize properly, use full official names.",
+      "If electrolyzer capacity in GW is given, convert to MW in the electrolyzer_capacity_mw field.",
+      "green_h2_capacity_mtpa should reflect HYDROGEN output only, not ammonia or other derivatives."
+    ],
+
+    "article_template": "Article URL: {url}\nArticle Title: {title}\n\nArticle Text:\n{text}"
+  },
+
+  "excel_columns": [
+    "Project ID",
+    "Project Name",
+    "Project Website",
+    "Company",
+    "Partners",
+    "Partners Source",
+    "Country",
+    "Region",
+    "Location",
+    "Location Source",
+    "Latitude",
+    "Longitude",
+    "Type",
+    "Total Project Cost (USD Million)",
+    "Total Project Cost Source",
+    "Project Status",
+    "Announcement",
+    "Commercial Operation Year",
+    "Commercial Operation Year Source",
+    "Production Technology",
+    "Production Technology Source",
+    "Electrolyzer Capacity in Megawatt (MW)",
+    "Electrolyzer Capacity Source",
+    "Power Feedstock",
+    "Power Feedstock Source",
+    "Reported Green Hydrogen Capacity in Million Tonnes Per Annum (Mtpa)",
+    "Reported Green Hydrogen Capacity Source",
+    "Final Product",
+    "Final Product Source",
+    "Final Product Capacity",
+    "Units",
+    "Final Product Capacity Source",
+    "Technology Vendor",
+    "Technology Vendor Source",
+    "Offtaker",
+    "Offtaker Source",
+    "Comments",
+    "Article URL",
+    "Last Updated"
+  ],
+
+  "country_to_region": {
+    "Argentina": "Americas",
+    "Brazil": "Americas",
+    "Chile": "Americas",
+    "Colombia": "Americas",
+    "Canada": "Americas",
+    "United States": "Americas",
+    "USA": "Americas",
+    "Mexico": "Americas",
+    "Peru": "Americas",
+    "Uruguay": "Americas",
+    "Paraguay": "Americas",
+    "Bolivia": "Americas",
+    "Ecuador": "Americas",
+    "Australia": "Oceania",
+    "New Zealand": "Oceania",
+    "Papua New Guinea": "Oceania",
+    "Germany": "Europe",
+    "France": "Europe",
+    "Spain": "Europe",
+    "Netherlands": "Europe",
+    "UK": "Europe",
+    "United Kingdom": "Europe",
+    "Norway": "Europe",
+    "Denmark": "Europe",
+    "Portugal": "Europe",
+    "Italy": "Europe",
+    "Belgium": "Europe",
+    "Sweden": "Europe",
+    "Finland": "Europe",
+    "Poland": "Europe",
+    "Greece": "Europe",
+    "Romania": "Europe",
+    "Austria": "Europe",
+    "Switzerland": "Europe",
+    "Ireland": "Europe",
+    "Czech Republic": "Europe",
+    "Hungary": "Europe",
+    "Croatia": "Europe",
+    "Serbia": "Europe",
+    "Ukraine": "Europe",
+    "Iceland": "Europe",
+    "Luxembourg": "Europe",
+    "India": "Asia",
+    "China": "Asia",
+    "Japan": "Asia",
+    "South Korea": "Asia",
+    "Singapore": "Asia",
+    "Malaysia": "Asia",
+    "Indonesia": "Asia",
+    "Thailand": "Asia",
+    "Vietnam": "Asia",
+    "Philippines": "Asia",
+    "Pakistan": "Asia",
+    "Bangladesh": "Asia",
+    "Kazakhstan": "Asia",
+    "Uzbekistan": "Asia",
+    "Mongolia": "Asia",
+    "Taiwan": "Asia",
+    "Saudi Arabia": "Middle East",
+    "UAE": "Middle East",
+    "United Arab Emirates": "Middle East",
+    "Oman": "Middle East",
+    "Qatar": "Middle East",
+    "Kuwait": "Middle East",
+    "Bahrain": "Middle East",
+    "Jordan": "Middle East",
+    "Israel": "Middle East",
+    "Iraq": "Middle East",
+    "Iran": "Middle East",
+    "Turkey": "Middle East",
+    "Egypt": "Africa",
+    "Morocco": "Africa",
+    "South Africa": "Africa",
+    "Namibia": "Africa",
+    "Kenya": "Africa",
+    "Nigeria": "Africa",
+    "Ethiopia": "Africa",
+    "Mauritania": "Africa",
+    "Algeria": "Africa",
+    "Tunisia": "Africa",
+    "Tanzania": "Africa",
+    "Mozambique": "Africa",
+    "Angola": "Africa",
+    "Senegal": "Africa",
+    "Djibouti": "Africa"
+  },
+
+  "additional_sources": [
+    "https://www.h2bulletin.com/",
+    "https://www.hydrogeninsight.com/",
+    "https://www.rechargenews.com/",
+    "https://www.greenbiz.com/",
+    "https://www.pv-magazine.com/",
+    "https://energymonitor.ai/",
+    "https://www.spglobal.com/commodityinsights/",
+    "https://www.irena.org/news",
+    "https://fuelcellsworks.com/",
+    "https://www.h2-view.com/"
+  ],
+
+  "duplicate_detection": {
+    "fuzzy_match_threshold": 85,
+    "match_on_fields": ["project_name", "company", "country", "location"]
+  }
+}
