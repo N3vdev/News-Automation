@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(py -m pip install openai)",
+      "Bash(pip install *)",
+      "Bash(python -W ignore -c ' *)",
+      "Bash(Get-ChildItem -Recurse -Path \"d:\\\\Automation\\\\NewsAutomation\\\\admin-panel\\\\src\\\\\" -Include *.jsx, *.js, *.css | Select-Object FullName | Format-Table -HideTableHeaders)",
+      "Bash(pip search *)",
+      "Bash(python -c \"from gnews import GNews; print\\('GNews OK'\\)\")",
+      "Bash(dir \"d:\\\\Automation\\\\NewsAutomation\\\\admin-panel\\\\src\\\\components\")",
+      "Bash(npm run *)",
+      "PowerShell(cd \"d:\\\\Automation\\\\NewsAutomation\\\\admin-panel\"; $env:CI=\"false\"; npx react-scripts build 2>&1 | Select-Object -Last 20)"
+    ]
+  }
+}

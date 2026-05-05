@@ -1,0 +1,18 @@
+{
+  "topic": "Search for articles about green hydrogen project announcements",
+  "columns": [
+    {
+      "name": "Project Name",
+      "description": ""
+    },
+    {
+      "name": "Company Name",
+      "description": ""
+    },
+    {
+      "name": "Total Project Cost in USD",
+      "description": ""
+    }
+  ],
+  "start_date": "2026-04-28"
+}

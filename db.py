@@ -1,5 +1,8 @@
 import os
 import psycopg2
+from dotenv import load_dotenv
+
+load_dotenv() 
 
 def get_db_connection():
     return psycopg2.connect(
@@ -7,7 +10,8 @@ def get_db_connection():
         database=os.environ["DB_NAME"],
         user=os.environ["DB_USER"],
         password=os.environ["DB_PASSWORD"],
-        port=5432
+        port=int(os.environ.get("DB_PORT", 5432)),
+        sslmode="require"
     )
 
 def insert_project(row_dict: dict, log=None):

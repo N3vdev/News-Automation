@@ -1,0 +1,2249 @@
+[17:57:59] ======================================================================
+[17:57:59] GDELT TEST — Green Hydrogen Project Announcements by Companies (Last 3 Months)
+[17:57:59] Date range : 2026-01-31 → 2026-05-01
+[17:57:59] Queries    : 12
+[17:57:59] Output     : gdelt_test_results.txt
+[17:57:59] ======================================================================
+
+[17:57:59] 
+[1/12] Query: ""green hydrogen" project announced company"
+[17:58:00]   ⏳ Rate-limited — waiting 5s before retry 1/3 ...
+[17:58:07]   ⏳ Rate-limited — waiting 15s before retry 2/3 ...
+[17:58:37]   → 194 returned, 194 new (total so far: 194)
+[17:58:40] 
+[2/12] Query: ""green hydrogen" project launches company"
+[17:58:42]   ⏳ Rate-limited — waiting 5s before retry 1/3 ...
+[17:58:50]   ⏳ Rate-limited — waiting 15s before retry 2/3 ...
+[17:59:08]   ⏳ Rate-limited — waiting 30s before retry 3/3 ...
+[17:59:40]   ✗ Still rate-limited after 3 retries — skipping query
+[17:59:40]   → 0 returned, 0 new (total so far: 194)
+[17:59:43] 
+[3/12] Query: ""green hydrogen" plant construction company announced"
+[17:59:46]   ⏳ Rate-limited — waiting 5s before retry 1/3 ...
+[18:00:05]   → 76 returned, 2 new (total so far: 196)
+[18:00:08] 
+[4/12] Query: ""green hydrogen" facility company investment announced"
+[18:00:33]   → 48 returned, 0 new (total so far: 196)
+[18:00:36] 
+[5/12] Query: ""green hydrogen" electrolyzer company project"
+[18:00:50]   → 57 returned, 39 new (total so far: 235)
+[18:00:53] 
+[6/12] Query: ""green hydrogen" production company project award"
+[18:01:25]   → 34 returned, 19 new (total so far: 254)
+[18:01:28] 
+[7/12] Query: ""green hydrogen" company groundbreaking inauguration"
+[18:01:37]   ⏳ Rate-limited — waiting 5s before retry 1/3 ...
+[18:01:54]   ⏳ Rate-limited — waiting 15s before retry 2/3 ...
+[18:02:18]   ⏳ Rate-limited — waiting 30s before retry 3/3 ...
+[18:02:54]   ✗ Still rate-limited after 3 retries — skipping query
+[18:02:54]   → 0 returned, 0 new (total so far: 254)
+[18:02:57] 
+[8/12] Query: ""green hydrogen" company contract signed project"
+[18:03:09]   → 56 returned, 32 new (total so far: 286)
+[18:03:12] 
+[9/12] Query: ""renewable hydrogen" company project announcement"
+[18:03:18]   ⏳ Rate-limited — waiting 5s before retry 1/3 ...
+[18:03:34]   → 5 returned, 3 new (total so far: 289)
+[18:03:37] 
+[10/12] Query: ""green hydrogen" company "final investment decision""
+[18:03:44]   → 45 returned, 32 new (total so far: 321)
+[18:03:47] 
+[11/12] Query: ""hydrogen" electrolyzer company commissioned announced"
+[18:04:07]   → 2 returned, 2 new (total so far: 323)
+[18:04:10] 
+[12/12] Query: ""green hydrogen" company expansion new plant"
+[18:04:15]   ⏳ Rate-limited — waiting 5s before retry 1/3 ...
+[18:04:24]   ⏳ Rate-limited — waiting 15s before retry 2/3 ...
+[18:04:49]   → 74 returned, 35 new (total so far: 358)
+
+[18:04:49] ======================================================================
+[18:04:49] RESULTS — 358 unique articles
+[18:04:49] ======================================================================
+
+[001] 2026-05-01  |  chinesepress.com
+      Title : 首席记者谈首季经济｜从  三个样本  看吉林全面振兴的  新质答卷 - 华侨网
+      URL   : https://www.chinesepress.com/archives/149611
+      Query : "green hydrogen" company contract signed project
+
+[002] 2026-05-01  |  baijiahao.baidu.com
+      Title : 首席记者谈首季经济｜从  三个样本  看吉林全面振兴的  新质答卷
+      URL   : https://baijiahao.baidu.com/s?id=1863887992867248937
+      Query : "green hydrogen" company contract signed project
+
+[003] 2026-05-01  |  southernhighlandnews.com.au
+      Title : BlueScope CEO Archibald says takeover bid blew her plan apart | Southern Highland News
+      URL   : https://www.southernhighlandnews.com.au/story/9236814/bluescope-ceo-archibald-says-takeover-bid-blew-her-plan-apart/
+      Query : "green hydrogen" company "final investment decision"
+
+[004] 2026-05-01  |  southcoastregister.com.au
+      Title : BlueScope CEO Archibald says takeover bid blew her plan apart | South Coast Register
+      URL   : https://www.southcoastregister.com.au/story/9236814/bluescope-ceo-archibald-says-takeover-bid-blew-her-plan-apart/
+      Query : "green hydrogen" company "final investment decision"
+
+[005] 2026-04-30  |  manilatimes.net
+      Title : TECHNIP ENERGIES Q1 2026 FINANCIAL RESULTS
+      URL   : https://www.manilatimes.net/2026/04/30/tmt-newswire/globenewswire/technip-energies-q1-2026-financial-results/2332306
+      Query : "green hydrogen" project announced company
+
+[006] 2026-04-30  |  cfi.net.cn
+      Title : [ 年报 ] 三旺通信 ( 688618 ): 深圳市三旺通信股份有限公司2025年年度报告摘要 - CFi . CN 中财网
+      URL   : http://www.cfi.net.cn/p20260430000386.html
+      Query : "green hydrogen" production company project award
+
+[007] 2026-04-30  |  tportal.hr
+      Title : Ina Grupa u prvom kvartalu s gubitkom od 2 , 3 milijuna eura
+      URL   : https://www.tportal.hr/biznis/clanak/ina-grupa-u-prvom-kvartalu-s-gubitkom-od-2-3-milijuna-eura-20260430
+      Query : "green hydrogen" company contract signed project
+
+[008] 2026-04-30  |  baijiahao.baidu.com
+      Title : 首席记者谈首季经济｜从  三个样本  看吉林全面振兴的  新质答卷
+      URL   : https://baijiahao.baidu.com/s?id=1863884027905412015
+      Query : "green hydrogen" company contract signed project
+
+[009] 2026-04-30  |  glasistre.hr
+      Title : Ina skliznula u minus : Prvo tromjesečje zaključila s gubitkom od 2 , 3 milijuna eura
+      URL   : https://www.glasistre.hr/gospodarstvo/2026/04/30/ina-skliznula-u-minus-prvo-tromjesecje-zakljucila-s-gubitkom-od-23-milijuna-eura-1066256
+      Query : "green hydrogen" company contract signed project
+
+[010] 2026-04-30  |  china.qianlong.com
+      Title : 首席记者谈首季经济｜从  三个样本  看吉林全面振兴的  新质答卷 - 千龙网 · 中国首都网
+      URL   : https://china.qianlong.com/2026/0430/8662512.shtml
+      Query : "green hydrogen" company contract signed project
+
+[011] 2026-04-30  |  photo.china.com.cn
+      Title : 首席记者谈首季经济丨从  三个样本  看吉林全面振兴的  新质答卷 _ 中国网
+      URL   : http://photo.china.com.cn/2026-04/30/content_118470801.shtml
+      Query : "green hydrogen" company contract signed project
+
+[012] 2026-04-30  |  ulladullatimes.com.au
+      Title : BlueScope CEO Archibald says takeover bid blew her plan apart | Milton Ulladulla Times
+      URL   : https://www.ulladullatimes.com.au/story/9236814/bluescope-ceo-archibald-says-takeover-bid-blew-her-plan-apart/
+      Query : "green hydrogen" company "final investment decision"
+
+[013] 2026-04-30  |  manilatimes.net
+      Title : Smart Power System ( SPS ) Unveils  Smart Power Day 2026 , Deepening Microgrid Resilience Through AI - Driven Dispatching
+      URL   : https://www.manilatimes.net/2026/04/30/tmt-newswire/pr-newswire/smart-power-system-sps-unveils-smart-power-day-2026-deepening-microgrid-resilience-through-ai-driven-dispatching/2332481
+      Query : "green hydrogen" company expansion new plant
+
+[014] 2026-04-30  |  cfi.net.cn
+      Title : [ 年报 ] 国电南瑞 ( 600406 ): 国电南瑞2025年年度报告摘要 - CFi . CN 中财网
+      URL   : http://www.cfi.net.cn/p20260430000343.html
+      Query : "green hydrogen" company expansion new plant
+
+[015] 2026-04-30  |  eco-business.com
+      Title : Global steelmakers can do much more to green their processes
+      URL   : https://www.eco-business.com/news/global-steelmakers-can-do-much-more-to-green-their-processes/
+      Query : "green hydrogen" company expansion new plant
+
+[016] 2026-04-29  |  cp24.com
+      Title : Newfoundland and Labrador budget projects $688M deficit
+      URL   : https://www.cp24.com/news/canada/2026/04/29/newfoundland-and-labrador-budget-projects-688-million-deficit/
+      Query : "green hydrogen" project announced company
+
+[017] 2026-04-29  |  finance.yahoo.com
+      Title : What Really Behind Plug Power 40 % Jump ?
+      URL   : https://finance.yahoo.com/markets/stocks/articles/really-behind-plug-power-40-152551332.html
+      Query : "green hydrogen" electrolyzer company project
+
+[018] 2026-04-29  |  hydrogenfuelnews.com
+      Title : Pajarito Powder Appoints CEO to Accelerate Hydrogen Production
+      URL   : https://www.hydrogenfuelnews.com/pajarito-powder-appoints-ceo-to-accelerate-hydrogen-production/8575733/
+      Query : "green hydrogen" electrolyzer company project
+
+[019] 2026-04-29  |  baijiahao.baidu.com
+      Title : 首席记者谈首季经济丨从  三个样本  看吉林全面振兴的  新质答卷
+      URL   : https://baijiahao.baidu.com/s?id=1863814319557674506
+      Query : "green hydrogen" company contract signed project
+
+[020] 2026-04-28  |  sydneysun.com
+      Title : Sungrow Hosts GRES 2026 , Showcasing Value - Driven Innovation Across Full Energy Scenarios
+      URL   : http://www.sydneysun.com/news/279016300/sungrow-hosts-gres-2026-showcasing-value-driven-innovation-across-full-energy-scenarios
+      Query : "green hydrogen" project announced company
+
+[021] 2026-04-28  |  aa.com.tr
+      Title : Acwa Power  ın Türkiyedeki 2 gigavatlık yatırımında süreç planlandığı gibi ilerliyor
+      URL   : https://www.aa.com.tr/tr/ekonomi/acwa-powerin-turkiyedeki-2-gigavatlik-yatiriminda-surec-planlandigi-gibi-ilerliyor/3920286
+      Query : "green hydrogen" project announced company
+
+[022] 2026-04-28  |  singaporestar.com
+      Title : Sungrow Hosts GRES 2026 , Showcasing Value - Driven Innovation Across Full Energy Scenarios
+      URL   : http://www.singaporestar.com/news/279016300/sungrow-hosts-gres-2026-showcasing-value-driven-innovation-across-full-energy-scenarios
+      Query : "green hydrogen" project announced company
+
+[023] 2026-04-28  |  vietnamtribune.com
+      Title : Sungrow Hosts GRES 2026 , Showcasing Value - Driven Innovation Across Full Energy Scenarios
+      URL   : http://www.vietnamtribune.com/news/279016300/sungrow-hosts-gres-2026-showcasing-value-driven-innovation-across-full-energy-scenarios
+      Query : "green hydrogen" project announced company
+
+[024] 2026-04-28  |  manilatimes.net
+      Title : Sungrow Hosts GRES 2026 , Showcasing Value - Driven Innovation Across Full Energy Scenarios
+      URL   : https://www.manilatimes.net/2026/04/28/tmt-newswire/pr-newswire/sungrow-hosts-gres-2026-showcasing-value-driven-innovation-across-full-energy-scenarios/2329969
+      Query : "green hydrogen" project announced company
+
+[025] 2026-04-28  |  finanznachrichten.de
+      Title : Sungrow Power Supply Co ., Ltd .: Sungrow Hosts GRES 2026 , Showcasing Value - Driven Innovation Across Full Energy Scenarios
+      URL   : https://www.finanznachrichten.de/nachrichten-2026-04/68319521-sungrow-power-supply-co-ltd-sungrow-hosts-gres-2026-showcasing-value-driven-innovation-across-full-energy-scenarios-008.htm
+      Query : "green hydrogen" project announced company
+
+[026] 2026-04-28  |  163.com
+      Title : 上海湾区科创城六年落子成势 ， 硬科技项目诠释  创新浓度  |金山
+      URL   : https://www.163.com/dy/article/KRKHQ55H05506BEH.html
+      Query : "green hydrogen" production company project award
+
+[027] 2026-04-28  |  mp.cnfol.com
+      Title : 孔明直播 ：《 4月29日热点信息+个股公告 》_ 中金在线财经号
+      URL   : http://mp.cnfol.com/32038/article/1777381945-142393464.html
+      Query : "green hydrogen" company expansion new plant
+
+[028] 2026-04-27  |  yangtse.com
+      Title : 开局之年看中国 · 遇见不一样的江苏| 南京栖霞这座  国家卓越级智能工厂  看绿氢创新践行  双碳  使命
+      URL   : https://www.yangtse.com/news/jiangsu/nanjing/202604/t20260427_346692.html
+      Query : "green hydrogen" production company project award
+
+[029] 2026-04-27  |  financeasia.com:443
+      Title : FinanceAsia Achievement Awards 2025 : Behind the financing , private markets & innovation deal winners
+      URL   : https://www.financeasia.com:443/article/financeasia-achievement-awards-2025-behind-the-financing-private-markets-inno/507607
+      Query : "green hydrogen" company expansion new plant
+
+[030] 2026-04-26  |  capitalfm.co.ke
+      Title : China - Kenya partnership unlocks geothermal potential of Great Rift Valley
+      URL   : https://www.capitalfm.co.ke/news/2026/04/china-kenya-partnership-unlocks-geothermal-potential-of-great-rift-valley/
+      Query : "green hydrogen" project announced company
+
+[031] 2026-04-25  |  sierraleonetimes.com
+      Title : ( Hello Africa ) China - Kenya partnership unlocks geothermal potential of Great Rift Valley
+      URL   : http://www.sierraleonetimes.com/news/279011236/hello-africa-china-kenya-partnership-unlocks-geothermal-potential-of-great-rift-valley
+      Query : "green hydrogen" project announced company
+
+[032] 2026-04-25  |  kenyastar.com
+      Title : ( Hello Africa ) China - Kenya partnership unlocks geothermal potential of Great Rift Valley
+      URL   : http://www.kenyastar.com/news/279011236/hello-africa-china-kenya-partnership-unlocks-geothermal-potential-of-great-rift-valley
+      Query : "green hydrogen" project announced company
+
+[033] 2026-04-25  |  hongkongherald.com
+      Title : ( Hello Africa ) China - Kenya partnership unlocks geothermal potential of Great Rift Valley
+      URL   : http://www.hongkongherald.com/news/279011236/hello-africa-china-kenya-partnership-unlocks-geothermal-potential-of-great-rift-valley
+      Query : "green hydrogen" project announced company
+
+[034] 2026-04-25  |  bignewsnetwork.com
+      Title : ( Hello Africa ) China - Kenya partnership unlocks geothermal potential of Great Rift Valley
+      URL   : http://www.bignewsnetwork.com/news/279011236/hello-africa-china-kenya-partnership-unlocks-geothermal-potential-of-great-rift-valley
+      Query : "green hydrogen" project announced company
+
+[035] 2026-04-24  |  skynews.com.au
+      Title : Peter FitzSimons quotes demeaning  Disneyland  War Memorial putdown as nation marks Anzac Day
+      URL   : https://www.skynews.com.au/insights-and-analysis/peter-fitzsimons-quotes-demeaning-disneyland-war-memorial-putdown-as-nation-marks-anzac-day/news-story/f7202b1f41b351b1960411740a0667d7?nk=4f8fec62acea0d753ad7233c3e9cc4ab-1777071705
+      Query : "green hydrogen" project announced company
+
+[036] 2026-04-24  |  hydrogenfuelnews.com
+      Title : Petronor and H2SITE Drive Hydrogen Production in Refining with Membrane Reactor Technology
+      URL   : https://www.hydrogenfuelnews.com/petronor-and-h2site-drive-hydrogen-production-in-refining-with-membrane-reactor-technology/8575677/
+      Query : "green hydrogen" project announced company
+
+[037] 2026-04-24  |  stcn.com
+      Title : 兰石重装 ： 资金占用问题已整改 资金充足全面保障业务发展
+      URL   : https://www.stcn.com/article/detail/3803537.html
+      Query : "green hydrogen" company contract signed project
+
+[038] 2026-04-24  |  hydrocarbonprocessing.com
+      Title : ATOME announces FID for $665 - MM green hydrogen project in Paraguay
+      URL   : http://www.hydrocarbonprocessing.com/news/2026/04/atome-announces-fid-for-665-mm-green-hydrogen-project-in-paraguay/
+      Query : "green hydrogen" company "final investment decision"
+
+[039] 2026-04-24  |  stockhouse.com
+      Title : How Siemens Energy , A . H . T . Syngas , and Plug Power Are Capitalizing on the Iran Crisis and How You Can Profit From It | 2026 - 04 - 24 | Investing News
+      URL   : https://stockhouse.com/opinion/contributors/2026/04/24/how-siemens-energy-a-h-t-syngas-and-plug-power-are-capitalizing-on-iran-crisis
+      Query : "green hydrogen" company expansion new plant
+
+[040] 2026-04-24  |  stock.jrj.com.cn
+      Title : 今日十大热股 ： 算力租赁 、 绿色电力受热捧 ， 晶科科技满分热度领衔 ， 华电辽能3天3板 、 金螳螂5天5板
+      URL   : https://stock.jrj.com.cn/2026/04/24085356866390.shtml
+      Query : "green hydrogen" company expansion new plant
+
+[041] 2026-04-23  |  telepolis.de
+      Title : Düngerpreise explodieren – Biobauern bleiben gelassen
+      URL   : https://www.telepolis.de/article/Duengerpreise-explodieren-Biobauern-bleiben-gelassen-11265149.html
+      Query : "green hydrogen" project announced company
+
+[042] 2026-04-23  |  newjerseytelegraph.com
+      Title : TGI Group and AMIRON GROUP Formalize Joint Venture for $1 . 29 Billion Sovereign Digital Infrastructure and Green Energy Ecosystem
+      URL   : http://www.newjerseytelegraph.com/news/279005490/tgi-group-and-amiron-group-formalize-joint-venture-for-129-billion-sovereign-digital-infrastructure-and-green-energy-ecosystem
+      Query : "green hydrogen" project announced company
+
+[043] 2026-04-23  |  baltictimes.com
+      Title : Green hydrogen at the Port of Klaipėda : construction completion certificate received
+      URL   : https://www.baltictimes.com/green_hydrogen_at_the_port_of_klaip_da__construction_completion_certificate_received/
+      Query : "green hydrogen" electrolyzer company project
+
+[044] 2026-04-23  |  baijiahao.baidu.com
+      Title : 辽宁铁岭 以项目提速促发展  向新
+      URL   : https://baijiahao.baidu.com/s?id=1863221512447533222
+      Query : "green hydrogen" company expansion new plant
+
+[045] 2026-04-23  |  baijiahao.baidu.com
+      Title : 辽宁铁岭 以项目提速促发展  向新
+      URL   : https://baijiahao.baidu.com/s?id=1863216093921730295
+      Query : "green hydrogen" company expansion new plant
+
+[046] 2026-04-22  |  cbc.ca
+      Title : Upper Afton wind project one step closer to construction
+      URL   : https://www.cbc.ca/news/canada/nova-scotia/upper-afton-wind-project-environmental-assessment-approval-9.7173598
+      Query : "green hydrogen" project announced company
+
+[047] 2026-04-22  |  californiatelegraph.com
+      Title : TGI Group and AMIRON GROUP Formalize Joint Venture for $1 . 29 Billion Sovereign Digital Infrastructure and Green Energy Ecosystem
+      URL   : http://www.californiatelegraph.com/news/279005490/tgi-group-and-amiron-group-formalize-joint-venture-for-129-billion-sovereign-digital-infrastructure-and-green-energy-ecosystem
+      Query : "green hydrogen" project announced company
+
+[048] 2026-04-22  |  hawaiitelegraph.com
+      Title : TGI Group and AMIRON GROUP Formalize Joint Venture for $1 . 29 Billion Sovereign Digital Infrastructure and Green Energy Ecosystem
+      URL   : http://www.hawaiitelegraph.com/news/279005490/tgi-group-and-amiron-group-formalize-joint-venture-for-129-billion-sovereign-digital-infrastructure-and-green-energy-ecosystem
+      Query : "green hydrogen" project announced company
+
+[049] 2026-04-22  |  tennesseedaily.com
+      Title : TGI Group and AMIRON GROUP Formalize Joint Venture for $1 . 29 Billion Sovereign Digital Infrastructure and Green Energy Ecosystem
+      URL   : http://www.tennesseedaily.com/news/279005490/tgi-group-and-amiron-group-formalize-joint-venture-for-129-billion-sovereign-digital-infrastructure-and-green-energy-ecosystem
+      Query : "green hydrogen" project announced company
+
+[050] 2026-04-22  |  fool.com
+      Title : Air Products ( APD ) Q4 2024 Earnings Transcript
+      URL   : https://www.fool.com/earnings/call-transcripts/2026/04/22/air-products-apd-q4-2024-earnings-transcript/?source=iedfolrf0000001
+      Query : "green hydrogen" project announced company
+
+[051] 2026-04-22  |  pr-inside.com
+      Title : TGI Group and AMIRON GROUP Formalize Joint Venture for $1 . 29 Billion ...
+      URL   : https://www.pr-inside.com/tgi-group-and-amiron-group-formalize-joint-venture-for-1-29-billion-r5181861.htm
+      Query : "green hydrogen" project announced company
+
+[052] 2026-04-22  |  finanznachrichten.de
+      Title : TGI Solar Power Group , Inc .: TGI Group and AMIRON GROUP Formalize Joint Venture for $1 . 29 Billion Sovereign Digital Infrastructure and Green Energy Ecosystem
+      URL   : https://www.finanznachrichten.de/nachrichten-2026-04/68272938-tgi-solar-power-group-inc-tgi-group-and-amiron-group-formalize-joint-venture-for-dollar-1-29-billion-sovereign-digital-infrastructure-and-green-energy-ec-200.htm
+      Query : "green hydrogen" project announced company
+
+[053] 2026-04-22  |  energy-storage.news
+      Title : Flow batteries hold potential for LDES but industry shows mixed fortunes so far
+      URL   : https://www.energy-storage.news/flow-batteries-hold-potential-for-ldes-but-industry-shows-mixed-fortunes-so-far/
+      Query : "green hydrogen" project announced company
+
+[054] 2026-04-22  |  novilist.hr
+      Title : Kvarner u središtu europske energetske i logističke karte . Konferencija Novog lista okuplja vodeće stručnjake
+      URL   : https://www.novilist.hr/novosti/gospodarstvo/kvarner-u-sredistu-europske-energetske-i-logisticke-karte-konferencija-novog-lista-okuplja-vodece-strucnjake/
+      Query : "green hydrogen" project announced company
+
+[055] 2026-04-22  |  stockhouse.com
+      Title : At the Heart of Industrial Transformation : HPQ Silicon , Plug Power , and Evonik | 2026 - 04 - 22 | Investing News
+      URL   : https://stockhouse.com/opinion/contributors/2026/04/22/at-heart-industrial-transformation-hpq-silicon-plug-power-and-evonik
+      Query : "green hydrogen" production company project award
+
+[056] 2026-04-22  |  investegate.co.uk
+      Title : Directorate change – Chief Financial Officer | Company Announcement
+      URL   : https://www.investegate.co.uk/announcement/rns/time-to-act-plc--tta/directorate-change-chief-financial-officer/9531528
+      Query : "green hydrogen" company expansion new plant
+
+[057] 2026-04-21  |  dailymail.com
+      Title : SMALL CAP MOVERS : From hydrogen to helium and the deal charging ITM Power towards the £1bn landmark
+      URL   : https://www.dailymail.com/money/markets/article-15741849/SMALL-CAP-MOVERS-hydrogen-helium-deal-charging-ITM-Power-1bn-landmark.html
+      Query : "green hydrogen" project announced company
+
+[058] 2026-04-21  |  dailypolitical.com
+      Title : Hydrogen Stocks To Watch Now – April 18th
+      URL   : https://www.dailypolitical.com/2026/04/21/hydrogen-stocks-to-watch-now-april-18th.html
+      Query : "green hydrogen" electrolyzer company project
+
+[059] 2026-04-21  |  stcn.com
+      Title : 从  讲远景  到  算细账 ！ 氢能产业迈入系统协同新阶段
+      URL   : https://www.stcn.com/article/detail/3771206.html
+      Query : "green hydrogen" production company project award
+
+[060] 2026-04-21  |  stcn.com
+      Title : 耐心资本与金融创新护航氢能产业化
+      URL   : https://www.stcn.com/article/detail/3768887.html
+      Query : "green hydrogen" company contract signed project
+
+[061] 2026-04-21  |  wallstreetcn.com
+      Title : 华尔街见闻早餐FM - Radio | 2026年4月21日
+      URL   : https://wallstreetcn.com/articles/3770443
+      Query : "green hydrogen" company contract signed project
+
+[062] 2026-04-21  |  index.hr
+      Title : Kina se godinama pripremala za ovakvu naftnu krizu
+      URL   : https://www.index.hr/vijesti/clanak/kako-je-kina-izbjegla-naftnu-krizu/2784027.aspx
+      Query : "green hydrogen" company expansion new plant
+
+[063] 2026-04-21  |  index.hr
+      Title : Kako je Kina izbjegla naftnu krizu
+      URL   : https://www.index.hr/vijesti/clanak/kako-je-kina-izbjegla-naftnu-krizu/2784027.aspx?index_tid=995413&index_ref=naslovnica_vijesti_najnovije_d
+      Query : "green hydrogen" company expansion new plant
+
+[064] 2026-04-21  |  index.hr
+      Title : Kako je Kina izbjegla naftnu krizu
+      URL   : https://www.index.hr/vijesti/clanak/kako-je-kina-izbjegla-naftnu-krizu/2784027.aspx?index_tid=995413&index_ref=naslovnica_vijesti_ostalo_d_1
+      Query : "green hydrogen" company expansion new plant
+
+[065] 2026-04-20  |  cleantechnica.com
+      Title : More Talk Of Green Hydrogen And Electrofuels Surfaces In Europe
+      URL   : https://cleantechnica.com/2026/04/20/defense-supplier-pitches-green-hydrogen-for-military-electrofuels/
+      Query : "green hydrogen" project announced company
+
+[066] 2026-04-20  |  hawaiitelegraph.com
+      Title : CHAR Tech Closes Acquisition of Elkem Biocarbon Assets in Saguenay , Quebec , Including 62 , 500 tonne Offtake , Facility and IP
+      URL   : http://www.hawaiitelegraph.com/news/278999989/char-tech-closes-acquisition-of-elkem-biocarbon-assets-in-saguenay-quebec-including-62500-tonne-offtake-facility-and-ip
+      Query : "green hydrogen" project announced company
+
+[067] 2026-04-20  |  newjerseytelegraph.com
+      Title : CHAR Tech Closes Acquisition of Elkem Biocarbon Assets in Saguenay , Quebec , Including 62 , 500 tonne Offtake , Facility and IP
+      URL   : http://www.newjerseytelegraph.com/news/278999989/char-tech-closes-acquisition-of-elkem-biocarbon-assets-in-saguenay-quebec-including-62500-tonne-offtake-facility-and-ip
+      Query : "green hydrogen" project announced company
+
+[068] 2026-04-20  |  hydrogenfuelnews.com
+      Title : Delay in Hydrogen Fuel Cell Truck Launch Highlights Infrastructure and Demand Hurdles
+      URL   : https://www.hydrogenfuelnews.com/delay-in-hydrogen-fuel-cell-truck-launch-highlights-infrastructure-and-demand-hurdles/8575629/
+      Query : "green hydrogen" electrolyzer company project
+
+[069] 2026-04-19  |  newswire.co.nz
+      Title : Build things again . Why New Zealand should finish what Muldoon started .
+      URL   : https://newswire.co.nz/2026/04/build-things-again-why-new-zealand-should-finish-what-muldoon-started/
+      Query : "green hydrogen" project announced company
+
+[070] 2026-04-19  |  abc.net.au
+      Title : Is making biofuels from canola and corn the solution to Australia future jet fuel shortages ?
+      URL   : https://www.abc.net.au/news/science/2026-04-19/are-saf-biofuels-solution-to-jet-fuel-shortages/106551088
+      Query : "green hydrogen" project announced company
+
+[071] 2026-04-19  |  finance.eastmoney.com
+      Title : 氢能产业迈向规模化发展阶段 四大行业上市公司加速  跑马圈地  _ 东方财富网
+      URL   : https://finance.eastmoney.com/a/202604203710015179.html
+      Query : "green hydrogen" company contract signed project
+
+[072] 2026-04-18  |  livemint.com
+      Title : Three power transmission companies with strong project pipelines
+      URL   : https://www.livemint.com/market/stock-market-news/power-transmission-stocks-power-transmission-stocks-india-power-grid-tata-power-11776480502791.html
+      Query : "green hydrogen" company expansion new plant
+
+[073] 2026-04-17  |  proactiveinvestors.co.uk
+      Title : SMALL - CAP MOVERS : From hydrogen to helium and the deal charging ITM Power towards the £1bn landmark
+      URL   : https://www.proactiveinvestors.co.uk/companies/news/1090747/small-cap-movers-from-hydrogen-to-helium-and-the-deal-charging-itm-power-towards-the-1bn-landmark-1090747.html
+      Query : "green hydrogen" project announced company
+
+[074] 2026-04-17  |  finance.sina.com.cn
+      Title : 山西十五五规划 ： 建设  五大基地  新增装机100GW ， 支持算力设施开展绿电直连 ， 拓展AI+电网 、 新能源 、 煤电应用场景试点示范 。_ 新浪财经 _ 新浪网
+      URL   : https://finance.sina.com.cn/roll/2026-04-18/doc-inhuwhak1768681.shtml
+      Query : "green hydrogen" company expansion new plant
+
+[075] 2026-04-17  |  freepressjournal.in
+      Title : Avaada Electro Gets SEBI Nod For ₹10 , 000 Crore IPO ; Sonaselection India , Grand Housing Also Cleared
+      URL   : https://www.freepressjournal.in/business/avaada-electro-gets-sebi-nod-for-10000-crore-ipo-sonaselection-india-grand-housing-also-cleared
+      Query : "green hydrogen" company expansion new plant
+
+[076] 2026-04-16  |  baijiahao.baidu.com
+      Title : 领跑  智造 ， 密码何在 黄石新质生产力的跃升路径
+      URL   : https://baijiahao.baidu.com/s?id=1862581744096624951
+      Query : "green hydrogen" company contract signed project
+
+[077] 2026-04-15  |  riotimesonline.com
+      Title : Brazil Renewable Energy 2026 : Wind , Solar & H2
+      URL   : https://www.riotimesonline.com/brazil-renewable-energy-2026-guide/
+      Query : "green hydrogen" project announced company
+
+[078] 2026-04-15  |  insidermonkey.com
+      Title : Energy Vault ( NRGV ): Among the Best AI Energy Stocks to Buy in 2026
+      URL   : https://www.insidermonkey.com/blog/energy-vault-nrgv-among-the-best-ai-energy-stocks-to-buy-in-2026-1737989/
+      Query : "green hydrogen" project announced company
+
+[079] 2026-04-15  |  pv-magazine.com
+      Title : Australian developer moves ahead with modular green hydrogen production plant
+      URL   : https://www.pv-magazine.com/2026/04/15/australian-developer-moves-ahead-with-modular-green-hydrogen-production-plant/
+      Query : "green hydrogen" project announced company
+
+[080] 2026-04-15  |  europe.chinadaily.com.cn
+      Title : Hydrogen sector scaling up rapidly
+      URL   : http://europe.chinadaily.com.cn/a/202604/15/WS69deeb76a310d6866eb437cf.html
+      Query : "green hydrogen" electrolyzer company project
+
+[081] 2026-04-15  |  usa.chinadaily.com.cn
+      Title : Hydrogen sector scaling up rapidly
+      URL   : http://usa.chinadaily.com.cn/a/202604/15/WS69deeb76a310d6866eb437cf.html
+      Query : "green hydrogen" electrolyzer company project
+
+[082] 2026-04-14  |  dailygalaxy.com
+      Title : While the World Fights over Oil , China Has Found an Alternative : It Building  Water - Powered  Airplanes
+      URL   : https://dailygalaxy.com/2026/04/china-water-powered-planes-oil-alternative/
+      Query : "green hydrogen" project announced company
+
+[083] 2026-04-14  |  pv-tech.org
+      Title : Fortescue to start operations at WA solar - plus - storage hub in 2028
+      URL   : https://www.pv-tech.org/fortescue-start-operations-western-australia-solar-plus-storage-hub-2028/
+      Query : "green hydrogen" project announced company
+
+[084] 2026-04-14  |  finanznachrichten.de
+      Title : Syntholene Energy Corp : Syntholene Energy Signs Site Lease and Receives Construction Permit at Historic Husavik Power Station for Demonstration Facility
+      URL   : https://www.finanznachrichten.de/nachrichten-2026-04/68188960-syntholene-energy-corp-syntholene-energy-signs-site-lease-and-receives-construction-permit-at-historic-husavik-power-station-for-demonstration-facili-296.htm
+      Query : "hydrogen" electrolyzer company commissioned announced
+
+[085] 2026-04-13  |  chip.pl
+      Title : BMW zaskoczyło świat . Tak wyjątkowy samochód to dla wielu marzenie
+      URL   : https://www.chip.pl/2026/04/pojemnik-magazynowania-wodoru-bmw-i5x-hydrogen
+      Query : "green hydrogen" company expansion new plant
+
+[086] 2026-04-12  |  newswire.co.nz
+      Title : It Time to Think Big Again
+      URL   : https://newswire.co.nz/2026/04/its-time-to-think-big-again/
+      Query : "green hydrogen" project announced company
+
+[087] 2026-04-12  |  businesstoday.in
+      Title : What explains India Energy Insecurity
+      URL   : https://www.businesstoday.in/magazine/cover-story/story/what-explains-indias-energy-insecurity-525271-2026-04-12
+      Query : "green hydrogen" production company project award
+
+[088] 2026-04-12  |  globaltimes.cn
+      Title : Backup to backbone : how China green power forges its new industries
+      URL   : https://www.globaltimes.cn/page/202604/1358695.shtml
+      Query : "green hydrogen" production company project award
+
+[089] 2026-04-12  |  newswire.co.nz
+      Title : How Building More Power Could Transform New Zealand Economy
+      URL   : https://newswire.co.nz/2026/04/how-building-more-power-could-transform-new-zealands-economy/
+      Query : "green hydrogen" company expansion new plant
+
+[090] 2026-04-11  |  newswire.co.nz
+      Title : New Zealand Electricity System Explained
+      URL   : https://newswire.co.nz/2026/04/new-zealands-electricity-system-explained/
+      Query : "green hydrogen" project announced company
+
+[091] 2026-04-11  |  baijiahao.baidu.com
+      Title : 新发路观察｜吉林发展的  根  与  叶
+      URL   : https://baijiahao.baidu.com/s?id=1862149317527282673
+      Query : "green hydrogen" production company project award
+
+[092] 2026-04-11  |  bignewsnetwork.com
+      Title : Xinhua Headlines : Backup to backbone : how China green power forges its new industries
+      URL   : http://www.bignewsnetwork.com/news/278977471/xinhua-headlines-backup-to-backbone-how-china-green-power-forges-its-new-industries
+      Query : "green hydrogen" production company project award
+
+[093] 2026-04-10  |  itnewsonline.com
+      Title : Energy Vault Enters Japanese Market with Acquisition of 850 MW Energy Storage Portfolio , Set to Capture One of the World Fastest - Growing Energy Storage Markets
+      URL   : https://www.itnewsonline.com/BusinessWire/Energy-Vault-Enters-Japanese-Market-with-Acquisition-of-850-MW-Energy-Storage-Portfolio-Set-to-Capture-One-of-the-Worlds-Fastest-Growing-Energy-Storage-Markets/37406
+      Query : "green hydrogen" project announced company
+
+[094] 2026-04-10  |  fnarena.com
+      Title : The Overnight Report : Seven Days Up ( US Stocks )
+      URL   : https://fnarena.com/index.php/2026/04/10/the-overnight-report-seven-days-up-us-stocks/
+      Query : "renewable hydrogen" company project announcement
+
+[095] 2026-04-10  |  storm.mg
+      Title : 林良陽觀點 ： 三星電子營運升溫的訊號 | 林良陽 | 評論
+      URL   : https://www.storm.mg/article/11118557
+      Query : "green hydrogen" company expansion new plant
+
+[096] 2026-04-09  |  bstok.pl
+      Title : Banki zwiększają finansowanie zielonych inwestycji - OZE już 10 % portfela
+      URL   : https://www.bstok.pl/banki-zwiekszaja-finansowanie-zielonych-inwestycji-oze-juz-10-portfela/
+      Query : "green hydrogen" project announced company
+
+[097] 2026-04-09  |  ddaily.co.kr:443
+      Title : 글로벌 에너지 전문가 영입  히타치에너지코리아 , 강동근 신임 대표 선임
+      URL   : https://www.ddaily.co.kr:443/page/view/2026040910395042889
+      Query : "green hydrogen" project announced company
+
+[098] 2026-04-09  |  investegate.co.uk
+      Title : GB Energy 40m investment and DESNZ 46 . 5m grant | Company Announcement
+      URL   : https://www.investegate.co.uk/announcement/rns/itm-power--itm/gb-energy-40m-investment-and-desnz-46-5m-grant/9511375
+      Query : "green hydrogen" production company project award
+
+[099] 2026-04-09  |  moneylife.in
+      Title : Nifty , Sensex Give Up Gains on Confusion Over Gulf Ceasefire – Thursday Market Report
+      URL   : https://moneylife.in/article/nifty-sensex-give-up-gains-on-confusion-over-gulf-ceasefire-thursday-market-report/80172.html
+      Query : "green hydrogen" company contract signed project
+
+[100] 2026-04-09  |  cfi.net.cn
+      Title : 佳电股份 ( 000922 ): 2025年年度网上业绩说明会投资者关系活动记录表 - CFi . CN 中财网
+      URL   : http://www.cfi.net.cn/p20260409000662.html
+      Query : "green hydrogen" company contract signed project
+
+[101] 2026-04-09  |  argusmedia.com
+      Title : Australia selects renewable projects for aid scheme
+      URL   : https://www.argusmedia.com/en/news-and-insights/latest-market-news/2811710-australia-selects-renewable-projects-for-aid-scheme
+      Query : "green hydrogen" company "final investment decision"
+
+[102] 2026-04-08  |  energy-pedia.com
+      Title : Chariot provides corporate overview
+      URL   : https://www.energy-pedia.com/news/general/chariot-provides-corporate-overview-203463
+      Query : "green hydrogen" project announced company
+
+[103] 2026-04-07  |  weekendpost.co.bw
+      Title : Oil Market Tensions Spur Botswana - Angola Talks
+      URL   : https://weekendpost.co.bw/oil-market-tensions-spur-botswana-angola-talks/
+      Query : "green hydrogen" project announced company
+
+[104] 2026-04-07  |  businesstimes.com.sg
+      Title : Oiltek to build sustainable aviation fuel plant in Sabah
+      URL   : https://www.businesstimes.com.sg/companies-markets/oiltek-co-develop-us350-million-sustainable-aviation-fuel-facility-sabah
+      Query : "green hydrogen" project announced company
+
+[105] 2026-04-07  |  power-technology.com
+      Title : Waaree subsidiary begins operations at 3GW facility in Gujarat
+      URL   : https://www.power-technology.com/news/waaree-subsidiary-begins-operations/
+      Query : "green hydrogen" plant construction company announced
+
+[106] 2026-04-07  |  benzinga.com
+      Title : Plug Power Stock Is Sliding Tuesday : What Going On ? - Plug Power ( NASDAQ : PLUG )
+      URL   : https://www.benzinga.com/trading-ideas/movers/26/04/51683603/plug-power-stock-is-sliding-tuesday-whats-going-on-4
+      Query : "green hydrogen" electrolyzer company project
+
+[107] 2026-04-07  |  jc.uol.com.br
+      Title : Como o governo Lula deseja fugir do impacto da guerra nas próximas eleies ? E não se tornar vítima dela ?
+      URL   : https://jc.uol.com.br/colunas/jc-negocios/2026/04/07/como-o-governo-lula-deseja-fugir-do-impacto-da-guerra-nas-proximas-eleicoes-e-nao-se-tornar-vitima-dela.html
+      Query : "renewable hydrogen" company project announcement
+
+[108] 2026-04-06  |  webwire.com
+      Title : Toward cheaper , cleaner hydrogen production
+      URL   : https://www.webwire.com/ViewPressRel.asp?aId=352854
+      Query : "green hydrogen" project announced company
+
+[109] 2026-04-06  |  corp.cnews.ru
+      Title : Первый в мире беспилотный самолет на водородном двигателе впервые в мире поднялся в воздух
+      URL   : https://corp.cnews.ru/news/top/2026-04-06_pervyj_v_mire_vodorodnyj
+      Query : "green hydrogen" project announced company
+
+[110] 2026-04-06  |  hydrogenfuelnews.com
+      Title : Hydrogen Production Setbacks at Plug Power After DOE Loan Suspension
+      URL   : https://www.hydrogenfuelnews.com/hydrogen-production-setbacks-at-plug-power-after-doe-loan-suspension/8575489/
+      Query : "green hydrogen" project announced company
+
+[111] 2026-04-04  |  cleantechnica.com
+      Title : Superfund Site Still On Track To Produce Green Hydrogen
+      URL   : https://cleantechnica.com/2026/04/04/superfund-site-still-on-track-for-solar-power-green-hydrogen/
+      Query : "green hydrogen" project announced company
+
+[112] 2026-04-04  |  welt.de
+      Title : Energiewirtschaft : „ Speicher , Netze und erneuerbare Energien sind der bessere Weg
+      URL   : https://www.welt.de/regionales/hamburg/article69cd09eb54836f652f88b29c/energiewirtschaft-speicher-netze-und-erneuerbare-energien-sind-der-bessere-weg.html
+      Query : "green hydrogen" company "final investment decision"
+
+[113] 2026-04-03  |  dailyexpress.com.my
+      Title : RM1 . 6 billion Sabah Sustainable Aviation Fuel production facility
+      URL   : http://dailyexpress.com.my/news/278702/rm1-6-billion-sabah-sustainable-aviation-fuel-production-facility/
+      Query : "green hydrogen" project announced company
+
+[114] 2026-04-02  |  news.cornell.edu
+      Title : On storm - ravaged Vieques , a microgrid builds resilience
+      URL   : https://news.cornell.edu/stories/2026/04/storm-ravaged-vieques-microgrid-builds-resilience
+      Query : "green hydrogen" electrolyzer company project
+
+[115] 2026-04-02  |  hydrocarbonprocessing.com
+      Title : Metafuels secures Dutch government grant to advance Rotterdam eSAF project
+      URL   : http://www.hydrocarbonprocessing.com/news/2026/04/metafuels-secures-dutch-government-grant-to-advance-rotterdam-esaf-project/
+      Query : "green hydrogen" production company project award
+
+[116] 2026-03-31  |  governorswindenergycoalition.org
+      Title : Texas saw a $50B future in clean energy . Then the political winds shifted . - Governor Wind Energy Coalition
+      URL   : https://governorswindenergycoalition.org/texas-saw-a-50b-future-in-clean-energy-then-the-political-winds-shifted/
+      Query : "green hydrogen" project announced company
+
+[117] 2026-03-31  |  gov.za
+      Title : President Cyril Ramaphosa : South Africa Investment Conference
+      URL   : https://www.gov.za/news/speeches/president-cyril-ramaphosa-south-africa-investment-conference-31-mar-2026
+      Query : "green hydrogen" project announced company
+
+[118] 2026-03-31  |  energy-storage.news
+      Title : Non - lithium ESS technology advances in US , Spain , and Scotland
+      URL   : https://www.energy-storage.news/roundup-non-lithium-energy-storage-system-technology-advances-in-us-spain-and-scotland/
+      Query : "green hydrogen" project announced company
+
+[119] 2026-03-31  |  storm.mg
+      Title : 林良陽觀點 ： 南韓科技產業復甦 ， 敲響台灣半導體領先優勢的警訊 | 林良陽 | 評論
+      URL   : https://www.storm.mg/article/11116129
+      Query : "green hydrogen" plant construction company announced
+
+[120] 2026-03-30  |  huffingtonpost.kr:443
+      Title : 허프포스트코리아
+      URL   : https://www.huffingtonpost.kr:443/article/256244
+      Query : "green hydrogen" project announced company
+
+[121] 2026-03-30  |  berliner-zeitung.de
+      Title : Grüner Wasserstoff bleibt graue Theorie : Stahlindustrie setzt auf fossile Alternative
+      URL   : https://www.berliner-zeitung.de/politik-gesellschaft/gruener-wasserstoff-bleibt-graue-theorie-stahlindustrie-setzt-auf-fossile-alternative-li.10025427
+      Query : "green hydrogen" project announced company
+
+[122] 2026-03-30  |  yicai.com
+      Title : 两个市场并重 ， 推进绿色燃料产业可持续发展
+      URL   : https://www.yicai.com/news/103110881.html
+      Query : "green hydrogen" company contract signed project
+
+[123] 2026-03-30  |  news.fjsen.com
+      Title : 纳米比亚专家 ： 中国绿色发展利好非洲能源转型
+      URL   : http://news.fjsen.com/2026-03/30/content_32159671.htm
+      Query : "green hydrogen" company contract signed project
+
+[124] 2026-03-30  |  gs.xinhuanet.com
+      Title : 陇东能源城 从  一油独大  到  多能迸发 - 新华网
+      URL   : http://www.gs.xinhuanet.com/20260330/c49c7c16a044454aafaf60af2a7b96da/c.html
+      Query : "green hydrogen" company expansion new plant
+
+[125] 2026-03-29  |  courant.com
+      Title : How clean energy firms are trying to survive the Trump era
+      URL   : https://www.courant.com/2026/03/29/how-clean-energy-firms-are-trying-to-survive-the-trump-era/
+      Query : "green hydrogen" project announced company
+
+[126] 2026-03-29  |  ksta.de:443
+      Title : Trotz Milliarden - Investitionen : Wasserstoff - Hochlauf in NRW hinkt
+      URL   : https://www.ksta.de:443/wirtschaft/trotz-milliarden-investitionen-wasserstoff-hochlauf-in-nrw-hinkt-1-1245647
+      Query : "green hydrogen" project announced company
+
+[127] 2026-03-28  |  manilatimes.net
+      Title : Fusion Fuel Highlights Royal Uranium 2 % NSR on Two Mineral Claims held by the Shea Creek Joint Venture , One of Canada Largest Undeveloped Uranium Projects in the Athabasca Basin
+      URL   : https://www.manilatimes.net/2026/03/28/tmt-newswire/globenewswire/fusion-fuel-highlights-royal-uraniums-2-nsr-on-two-mineral-claims-held-by-the-shea-creek-joint-venture-one-of-canadas-largest-undeveloped-uranium-projects-in-the-athabasca-basin/2309691
+      Query : "green hydrogen" project announced company
+
+[128] 2026-03-28  |  dailypolitical.com
+      Title : Hydrogen Stocks Worth Watching – March 25th
+      URL   : https://www.dailypolitical.com/2026/03/28/hydrogen-stocks-worth-watching-march-25th.html
+      Query : "green hydrogen" electrolyzer company project
+
+[129] 2026-03-27  |  hellenicshippingnews.com
+      Title : E - methane to take off as TES launches SEA - LNG membership | Hellenic Shipping News Worldwide
+      URL   : https://www.hellenicshippingnews.com/e-methane-to-take-off-as-tes-launches-sea-lng-membership/
+      Query : "green hydrogen" project announced company
+
+[130] 2026-03-27  |  themarketsdaily.com
+      Title : Analyzing Fusion Fuel Green ( NASDAQ : HTOO ) & Siemens ( OTCMKTS : SIEGY )
+      URL   : https://www.themarketsdaily.com/2026/03/27/analyzing-fusion-fuel-green-nasdaqhtoo-siemens-otcmktssiegy.html
+      Query : "green hydrogen" electrolyzer company project
+
+[131] 2026-03-27  |  finance.eastmoney.com
+      Title : 新政东风起 亿华通能否突围氢能商业化困局 ？ _ 东方财富网
+      URL   : https://finance.eastmoney.com/a/202603283687555358.html
+      Query : "green hydrogen" production company project award
+
+[132] 2026-03-27  |  livemint.com
+      Title : This transformer stock surged 70 % in two months . Are the positives priced in ?
+      URL   : https://www.livemint.com/market/stock-market-news/transformer-stocks-power-demand-india-atlanta-stock-price-11774511381434.html
+      Query : "green hydrogen" company expansion new plant
+
+[133] 2026-03-26  |  ksta.de:443
+      Title : Trotz Milliarden - Investitionen : Wasserstoff - Hochlauf in NRW hinkt
+      URL   : https://www.ksta.de:443/wirtschaft/trotz-milliarden-investitionen-wasserstoff-hochlauf-in-nrw-hinkt-1245647
+      Query : "green hydrogen" project announced company
+
+[134] 2026-03-26  |  blisty.cz
+      Title : Dusíková past | 18 . 3 . 2026 | Britské listy
+      URL   : https://blisty.cz/art/132353-dusikova-past.html
+      Query : "green hydrogen" project announced company
+
+[135] 2026-03-26  |  cantechletter.com
+      Title : TIDEWATER RENEWABLES LTD . ANNOUNCES FOURTH QUARTER AND FULL YEAR 2025 RESULTS , OPERATIONAL UPDATE AND 2026 GUIDANCE
+      URL   : https://www.cantechletter.com/newswires/tidewater-renewables-ltd-announces-fourth-quarter-and-full-year-2025-results-operational-update-and-2026-guidance/
+      Query : "renewable hydrogen" company project announcement
+
+[136] 2026-03-25  |  finance.yahoo.com
+      Title : Octopus Renewables Infrastructure Trust H2 Earnings Call Highlights
+      URL   : https://finance.yahoo.com/sectors/energy/articles/octopus-renewables-infrastructure-trust-h2-153648417.html
+      Query : "green hydrogen" project announced company
+
+[137] 2026-03-25  |  cnnturk.com
+      Title : DAPEK Endüstri Bölgesi için stratejik ortaklık - Son Dakika Ekonomi Haberleri
+      URL   : https://www.cnnturk.com/ekonomi/dapek-endustri-bolgesi-icin-stratejik-ortaklik-2410097
+      Query : "green hydrogen" project announced company
+
+[138] 2026-03-25  |  manilatimes.net
+      Title : Fusion Fuel Highlights Royal Uranium 2 % NSR on Shea Creek Project , One of Canada Largest Undeveloped Uranium Resources in the Athabasca Basin
+      URL   : https://www.manilatimes.net/2026/03/25/tmt-newswire/globenewswire/fusion-fuel-highlights-royal-uraniums-2-nsr-on-shea-creek-project-one-of-canadas-largest-undeveloped-uranium-resources-in-the-athabasca-basin/2307568
+      Query : "green hydrogen" project announced company
+
+[139] 2026-03-25  |  themarketsdaily.com
+      Title : Hydrogen Stocks Worth Watching – March 25th
+      URL   : https://www.themarketsdaily.com/2026/03/25/hydrogen-stocks-worth-watching-march-25th.html
+      Query : "green hydrogen" electrolyzer company project
+
+[140] 2026-03-25  |  abc.net.au
+      Title : Questions over deal between AI company Firmus and Tasmania power generator
+      URL   : https://www.abc.net.au/news/2026-03-25/questions-over-electricity-deal-between-tas-hydro-and-firmus-ai/106495132
+      Query : "green hydrogen" company expansion new plant
+
+[141] 2026-03-24  |  boersennews.de
+      Title : Repsol : Vom Ölgiganten zum Multi - Energie - Pionier – Die Strategie der profitablen Dekarbonisierung
+      URL   : https://www.boersennews.de/nachrichten/partner/dzBank/repsol-vom-oelgiganten-zum-multi-energie-pionier-die-strategie-der-profitablen-dekarbonisierung/5086009/
+      Query : "green hydrogen" project announced company
+
+[142] 2026-03-24  |  aninews.in
+      Title : India critical minerals push gains pace ; Hindustan Power gets PGE block in MP for exploration
+      URL   : https://aninews.in/news/business/indias-critical-minerals-push-gains-pace-hindustan-power-gets-pge-block-in-mp-for-exploration20260324152133/
+      Query : "green hydrogen" project announced company
+
+[143] 2026-03-24  |  bignewsnetwork.com
+      Title : India critical minerals push gains pace ; Hindustan Power gets PGE block in MP for exploration
+      URL   : http://www.bignewsnetwork.com/news/278941083/india-critical-minerals-push-gains-pace-hindustan-power-gets-pge-block-in-mp-for-exploration
+      Query : "green hydrogen" project announced company
+
+[144] 2026-03-23  |  pv-magazine.com
+      Title : Spain completes testing of Europe largest research vanadium BESS – pv magazine International
+      URL   : https://www.pv-magazine.com/2026/03/23/spain-completes-testing-of-europes-largest-research-vanadium-bess/
+      Query : "green hydrogen" electrolyzer company project
+
+[145] 2026-03-23  |  philippinetimes.com
+      Title : Sungrow Hydrogen Powers Global Green Transition with New Project Shipments Across Three Continents
+      URL   : http://www.philippinetimes.com/news/278938574/sungrow-hydrogen-powers-global-green-transition-with-new-project-shipments-across-three-continents
+      Query : "green hydrogen" electrolyzer company project
+
+[146] 2026-03-23  |  singaporestar.com
+      Title : Sungrow Hydrogen Powers Global Green Transition with New Project Shipments Across Three Continents
+      URL   : http://www.singaporestar.com/news/278938574/sungrow-hydrogen-powers-global-green-transition-with-new-project-shipments-across-three-continents
+      Query : "green hydrogen" electrolyzer company project
+
+[147] 2026-03-23  |  vietnamtribune.com
+      Title : Sungrow Hydrogen Powers Global Green Transition with New Project Shipments Across Three Continents
+      URL   : http://www.vietnamtribune.com/news/278938574/sungrow-hydrogen-powers-global-green-transition-with-new-project-shipments-across-three-continents
+      Query : "green hydrogen" electrolyzer company project
+
+[148] 2026-03-23  |  malaysiasun.com
+      Title : Sungrow Hydrogen Powers Global Green Transition with New Project Shipments Across Three Continents
+      URL   : http://www.malaysiasun.com/news/278938574/sungrow-hydrogen-powers-global-green-transition-with-new-project-shipments-across-three-continents
+      Query : "green hydrogen" electrolyzer company project
+
+[149] 2026-03-22  |  finance.eastmoney.com
+      Title : 氢能产业化拐点已至 ？ 最高16亿元奖补撬动万亿市场 行业这些难题待突破 _ 东方财富网
+      URL   : https://finance.eastmoney.com/a/202603223679662983.html
+      Query : "green hydrogen" production company project award
+
+[150] 2026-03-22  |  chronline.com
+      Title : A $1 gas pipeline deal fuels debate on Oregon energy future
+      URL   : http://www.chronline.com/stories/a-1-gas-pipeline-deal-fuels-debate-on-oregons-energy-future,398712
+      Query : "green hydrogen" company expansion new plant
+
+[151] 2026-03-21  |  news.day.az
+      Title : Ветроэнергетика становится ключевым драйвером энергетической трансформации Азербайджана
+      URL   : https://news.day.az/economy/1823623.html
+      Query : "green hydrogen" project announced company
+
+[152] 2026-03-20  |  sc.stock.cnfol.com
+      Title : 复洁科技 ： 3月10日接受机构调研 ， 国投证券热点行业春季策略交流会 、 华创证券2026年春季策略会参与 _ 股市要闻 _ 市场 _ 中金在线
+      URL   : http://sc.stock.cnfol.com/gushiyaowen/20260320/32085912.shtml
+      Query : "green hydrogen" company contract signed project
+
+[153] 2026-03-20  |  yeniazerbaycan.com
+      Title : Çindən Azərbaycana böyükhəcmli  yaşıl sərmayə  lər
+      URL   : https://www.yeniazerbaycan.com/Gundem_e139154_az.html
+      Query : "green hydrogen" company contract signed project
+
+[154] 2026-03-19  |  hellenicshippingnews.com
+      Title : Delivering A Just And Equitable Transition : Alternatives For Effective And Credible Management Of Shipping Climate Funds
+      URL   : https://www.hellenicshippingnews.com/delivering-a-just-and-equitable-transition-alternatives-for-effective-and-credible-management-of-shippings-climate-funds/
+      Query : "green hydrogen" project announced company
+
+[155] 2026-03-19  |  thebatavian.com
+      Title : Allies of TSN hosts  Desserts and Data Center Discussion March 5 at Richmond Memorial Library
+      URL   : https://www.thebatavian.com/reader-submitted/allies-of-tsn-hosts-desserts-and-data-center-discussions-march-5-at-richmond
+      Query : "green hydrogen" project announced company
+
+[156] 2026-03-19  |  torontotelegraph.com
+      Title : CHAR Technologies Announces Closing of Previously Announced Private Placement , Initiation of New Marketing Efforts
+      URL   : http://www.torontotelegraph.com/news/278931711/char-technologies-announces-closing-of-previously-announced-private-placement-initiation-of-new-marketing-efforts
+      Query : "green hydrogen" project announced company
+
+[157] 2026-03-19  |  thenorthernlight.com
+      Title : Demolition of last Northwest aluminum smelter marks end of era
+      URL   : http://www.thenorthernlight.com/stories/untitled,42987
+      Query : "green hydrogen" project announced company
+
+[158] 2026-03-19  |  finanznachrichten.de
+      Title : Sparc Technologies wird an der Frankfurter Wertpapierbörse gelistet
+      URL   : https://www.finanznachrichten.de/nachrichten-2026-03/67983246-sparc-technologies-wird-an-der-frankfurter-wertpapierboerse-gelistet-248.htm
+      Query : "green hydrogen" company expansion new plant
+
+[159] 2026-03-18  |  finance.yahoo.com
+      Title : Ecopetrol ( EC ) Q4 2025 Earnings Call Transcript
+      URL   : https://finance.yahoo.com/news/ecopetrol-ec-q4-2025-earnings-163634425.html
+      Query : "green hydrogen" project announced company
+
+[160] 2026-03-18  |  boerse-online.de
+      Title : BÖRSE ONLINE – Seit 1987 unterstützt BÖRSE ONLINE jede Woche Anleger bei ihren Investment - Entscheidungen . Zentrale Themen der Berichterstattung sind fundamentale Markt - und Aktienanalysen , Charttechnik , Handelsstrategien sowie verschiedene Trad...
+      URL   : https://www.boerse-online.de/dpa-afx/roundupnach-gewinnwarnung-thyssenkrupp-nucera-optimistischer-fuer-neugeschaeft-510552.html
+      Query : "green hydrogen" project announced company
+
+[161] 2026-03-18  |  blisty.cz
+      Title : Dusíková past | 18 . 3 . 2026 | Britské listy
+      URL   : https://www.blisty.cz/art/132353-dusikova-past.html
+      Query : "green hydrogen" project announced company
+
+[162] 2026-03-18  |  stcn.com
+      Title : 氢能新政激活重点产业应用 燃料电池汽车 、 绿色氨醇等领域将获益
+      URL   : https://www.stcn.com/article/detail/3682293.html
+      Query : "green hydrogen" production company project award
+
+[163] 2026-03-18  |  163.com
+      Title : 总投资10亿元 ！ 萧山又一总部项目落地 ！ 得主为金帝系
+      URL   : https://www.163.com/dy/article/KO9TACDT0535A6CE.html
+      Query : "green hydrogen" company contract signed project
+
+[164] 2026-03-18  |  boerse-online.de
+      Title : BÖRSE ONLINE – Seit 1987 unterstützt BÖRSE ONLINE jede Woche Anleger bei ihren Investment - Entscheidungen . Zentrale Themen der Berichterstattung sind fundamentale Markt - und Aktienanalysen , Charttechnik , Handelsstrategien sowie verschiedene Trad...
+      URL   : https://www.boerse-online.de/dpa-afx/eqs-adhoc-thyssenkrupp-nucera-gewinnt-300-mw-wasserstoffprojekt-in-spanien-und-konkretisiert-die-konzernprognose-fuer-den-auftragseingang-fuer-das-gj-202526-deutsch-510477.html
+      Query : "green hydrogen" company "final investment decision"
+
+[165] 2026-03-18  |  finanzen.ch
+      Title : EQS - Adhoc : thyssenkrupp nucera gewinnt 300 - MW - Wasserstoffprojekt in Spanien und konkretisiert die Konzernprognose für den Auftragseingang für das GJ 2025 / 26
+      URL   : https://www.finanzen.ch/nachrichten/aktien/eqs-adhoc-thyssenkrupp-nucera-gewinnt-300-mw-wasserstoffprojekt-in-spanien-und-konkretisiert-die-konzernprognose-fuer-den-auftragseingang-fuer-das-gj-2025-26-1035940156
+      Query : "green hydrogen" company "final investment decision"
+
+[166] 2026-03-18  |  aktiencheck.de
+      Title : EQS - Adhoc : thyssenkrupp nucera gewinnt 300 - MW - Wasserstoffprojekt in Spanien und konkretisiert die Konzernprognose für den Auftragseingang für das GJ 2025 / 26 ( deutsch ) ()
+      URL   : https://www.aktiencheck.de/analysen/Artikel-EQS_Adhoc_thyssenkrupp_nucera_gewinnt_300_MW_Wasserstoffprojekt_Spanien_und_konkretisiert_Konzernprognose_fuer_Auftragseingang_fuer_GJ_2025_26_deutsch-19571133
+      Query : "green hydrogen" company "final investment decision"
+
+[167] 2026-03-18  |  aktiencheck.de
+      Title : EQS - Adhoc : thyssenkrupp nucera gewinnt 300 - MW - Wasserstoffprojekt in Spanien und konkretisiert die Konzernprognose für den Auftragseingang für das GJ 2025 / 26 ( deutsch ) ()
+      URL   : https://www.aktiencheck.de/news/Artikel-EQS_Adhoc_thyssenkrupp_nucera_gewinnt_300_MW_Wasserstoffprojekt_Spanien_und_konkretisiert_Konzernprognose_fuer_Auftragseingang_fuer_GJ_2025_26_deutsch-19571133
+      Query : "green hydrogen" company "final investment decision"
+
+[168] 2026-03-18  |  finanzen.net
+      Title : EQS - Adhoc : thyssenkrupp nucera gewinnt 300 - MW - Wasserstoffprojekt in Spanien und konkretisiert die Konzernprognose für den Auftragseingang für das GJ 2025 / 26
+      URL   : https://www.finanzen.net/nachricht/aktien/eqs-adhoc-thyssenkrupp-nucera-gewinnt-300-mw-wasserstoffprojekt-in-spanien-und-konkretisiert-die-konzernprognose-f-r-den-auftragseingang-f-r-das-gj-2025-26-15562428
+      Query : "green hydrogen" company "final investment decision"
+
+[169] 2026-03-18  |  markets.financialcontent.com
+      Title : FinancialContent - The New Industrial Powerhouse : How the Southeast is Defying National Headwinds in 2026
+      URL   : https://markets.financialcontent.com/stocks/article/marketminute-2026-3-18-the-new-industrial-powerhouse-how-the-southeast-is-defying-national-headwinds-in-2026
+      Query : "green hydrogen" company expansion new plant
+
+[170] 2026-03-17  |  stiripesurse.ro
+      Title : First module for green hydrogen production at Petrobrazi refinery , delivered
+      URL   : https://www.stiripesurse.ro/first-module-for-green-hydrogen-production-at-petrobrazi-refinery-delivered_3868763
+      Query : "green hydrogen" project announced company
+
+[171] 2026-03-17  |  romaniapress.com
+      Title : Romania : Oscar - winning director Natalie Mustea ?? to open American (…)
+      URL   : https://www.romaniapress.com/news=191783
+      Query : "green hydrogen" project announced company
+
+[172] 2026-03-17  |  romaniapress.com
+      Title : Romania :  1 Minute Orchestra  challenges Romanian students to turn recycled (…)
+      URL   : https://www.romaniapress.com/news=191782
+      Query : "green hydrogen" project announced company
+
+[173] 2026-03-17  |  romaniapress.com
+      Title : Romania : PPC Blue Teams Up with Selgros to Install 100 EV Charging Points (…)
+      URL   : https://www.romaniapress.com/news=191789
+      Query : "green hydrogen" project announced company
+
+[174] 2026-03-17  |  forbes.com
+      Title : Billionaire Mukesh Ambani Reliance Inks $3 Billion Deal To Supply Green Ammonia To Korea Samsung C & T
+      URL   : https://www.forbes.com/sites/yessarrosendar/2026/03/16/billionaire-mukesh-ambanis-reliance-inks-3-billion-deal-to-supply-green-ammonia-to-koreas-samsung-ct/
+      Query : "green hydrogen" project announced company
+
+[175] 2026-03-17  |  hydrogenfuelnews.com
+      Title : Hydrogen Fuels Zero - emission Bodø - Lofoten Ferry Project – Hydrogen Fuel News
+      URL   : https://www.hydrogenfuelnews.com/hydrogen-fuels-zero-emission-bodo-lofoten-ferry-project/8575264/
+      Query : "green hydrogen" electrolyzer company project
+
+[176] 2026-03-17  |  163.com
+      Title : 油价飙升 ， 最高16亿奖励  砸  向氢能 ！ 降氢价先降电价 ？ |燃料|电解槽|新能源|电解水
+      URL   : https://www.163.com/dy/article/KO8CRHJ30519APGA.html
+      Query : "green hydrogen" production company project award
+
+[177] 2026-03-17  |  sc.stock.cnfol.com
+      Title : 三部门重磅部署 ！ 氢能产业迎来政策窗口期 _ 股市要闻 _ 市场 _ 中金在线
+      URL   : http://sc.stock.cnfol.com/gushiyaowen/20260317/32074641.shtml
+      Query : "green hydrogen" production company project award
+
+[178] 2026-03-17  |  hydrogenfuelnews.com
+      Title : Green Hydrogen Powers Local Ammonia Production In Moree – Hydrogen Fuel News
+      URL   : https://www.hydrogenfuelnews.com/green-hydrogen-powers-local-ammonia-production-in-moree/8575225/
+      Query : "green hydrogen" company "final investment decision"
+
+[179] 2026-03-16  |  yahoo.com
+      Title : Demolition of last Northwest aluminum smelter signals end of an industrial era
+      URL   : https://www.yahoo.com/news/articles/demolition-last-northwest-aluminum-smelter-130005908.html
+      Query : "green hydrogen" project announced company
+
+[180] 2026-03-16  |  yicai.com
+      Title : 三部门部署氢能综合应用试点 ， 将确定5个城市群范围
+      URL   : https://www.yicai.com/news/103088453.html
+      Query : "green hydrogen" production company project award
+
+[181] 2026-03-15  |  torontotelegraph.com
+      Title : SEG Announced 2025 Annual Results Initiating First Special Dividend Distribution Payout Ratio Reached 88 % Newly Signed Orders Exceeded RMB100 - Billion Mark for the Second Consecutive Year
+      URL   : http://www.torontotelegraph.com/news/278923751/seg-announced-2025-annual-results-initiating-first-special-dividend-distribution-payout-ratio-reached-88-newly-signed-orders-exceeded-rmb100-billion-mark-for-the-second-consecutive-year
+      Query : "green hydrogen" project announced company
+
+[182] 2026-03-15  |  newjerseytelegraph.com
+      Title : SEG Announced 2025 Annual Results Initiating First Special Dividend Distribution Payout Ratio Reached 88 % Newly Signed Orders Exceeded RMB100 - Billion Mark for the Second Consecutive Year
+      URL   : http://www.newjerseytelegraph.com/news/278923751/seg-announced-2025-annual-results-initiating-first-special-dividend-distribution-payout-ratio-reached-88-newly-signed-orders-exceeded-rmb100-billion-mark-for-the-second-consecutive-year
+      Query : "green hydrogen" project announced company
+
+[183] 2026-03-15  |  hawaiitelegraph.com
+      Title : SEG Announced 2025 Annual Results Initiating First Special Dividend Distribution Payout Ratio Reached 88 % Newly Signed Orders Exceeded RMB100 - Billion Mark for the Second Consecutive Year
+      URL   : http://www.hawaiitelegraph.com/news/278923751/seg-announced-2025-annual-results-initiating-first-special-dividend-distribution-payout-ratio-reached-88-newly-signed-orders-exceeded-rmb100-billion-mark-for-the-second-consecutive-year
+      Query : "green hydrogen" project announced company
+
+[184] 2026-03-15  |  californiatelegraph.com
+      Title : SEG Announced 2025 Annual Results Initiating First Special Dividend Distribution Payout Ratio Reached 88 % Newly Signed Orders Exceeded RMB100 - Billion Mark for the Second Consecutive Year
+      URL   : http://www.californiatelegraph.com/news/278923751/seg-announced-2025-annual-results-initiating-first-special-dividend-distribution-payout-ratio-reached-88-newly-signed-orders-exceeded-rmb100-billion-mark-for-the-second-consecutive-year
+      Query : "green hydrogen" project announced company
+
+[185] 2026-03-15  |  finanznachrichten.de
+      Title : SEG Announced 2025 Annual Results Initiating First Special Dividend Distribution Payout Ratio Reached 88 % Newly Signed Orders Exceeded RMB100 - Billion Mark for the Second Consecutive Year - 3 -
+      URL   : https://www.finanznachrichten.de/nachrichten-2026-03/67945122-seg-announced-2025-annual-results-initiating-first-special-dividend-distribution-payout-ratio-reached-88-newly-signed-orders-exceeded-rmb100-billion-015.htm
+      Query : "green hydrogen" project announced company
+
+[186] 2026-03-13  |  watertechonline.com
+      Title : Asahi Kasei Launches 1 - MW Alkaline Water Electrolyzer at Finnish Hydrogen Station
+      URL   : https://www.watertechonline.com/industry/power-generation/article/55363893/asahi-kasei-launches-1-mw-alkaline-water-electrolyzer-at-finnish-hydrogen-station
+      Query : "green hydrogen" electrolyzer company project
+
+[187] 2026-03-13  |  baltictimes.com
+      Title : CIS Liepaja and LSEZ NorSAF to cooperate in developing Green Hydrogen and Sustainable Aviation Fuel projects
+      URL   : https://www.baltictimes.com/cis_liepaja_and_lsez_norsaf_to_cooperate_in_developing_green_hydrogen_and_sustainable_aviation_fuel_projects/
+      Query : "green hydrogen" company "final investment decision"
+
+[188] 2026-03-13  |  namibian.com.na
+      Title : Why Namibia green energy dream could be a red flag for penguins - Energy Centre
+      URL   : https://www.namibian.com.na/why-namibias-green-energy-dream-could-be-a-red-flag-for-penguins/
+      Query : "green hydrogen" company "final investment decision"
+
+[189] 2026-03-12  |  finance.yahoo.com
+      Title : Buying Plug Power Taught Me a Costly Lesson
+      URL   : https://finance.yahoo.com/news/buying-plug-power-taught-costly-154100301.html
+      Query : "green hydrogen" project announced company
+
+[190] 2026-03-12  |  investegate.co.uk
+      Title : Director Dealings | Company Announcement
+      URL   : https://www.investegate.co.uk/announcement/rns/chariot-limited--char/director-dealings-/9472207
+      Query : "green hydrogen" project announced company
+
+[191] 2026-03-12  |  fingerlakes1.com
+      Title : Behind Ithaca decision to end Flock contract
+      URL   : https://www.fingerlakes1.com/2026/03/12/behind-ithacas-decision-to-end-flock-contract/
+      Query : "green hydrogen" project announced company
+
+[192] 2026-03-12  |  hydrogenfuelnews.com
+      Title : MannTek Acquires Insplorion Sensor Business For SEK 5 . 5M – Hydrogen Fuel News
+      URL   : https://www.hydrogenfuelnews.com/manntek-acquires-insplorions-sensor-business-for-sek-5-5m/8575207/
+      Query : "green hydrogen" project announced company
+
+[193] 2026-03-12  |  trend.az
+      Title : SOCAR explores geothermal energy potential in Azerbaijan with U . S . partners – Afghan Isayev ( Exclusive interview )
+      URL   : https://www.trend.az/business/4163567.html
+      Query : "green hydrogen" project announced company
+
+[194] 2026-03-12  |  centrumpr.pl
+      Title : Drugi szok energetyczny : dlaczego Europa nadal nie ma bezpieczeństwa energetycznego
+      URL   : https://centrumpr.pl/artykul/drugi-szok-energetyczny-dlaczego-europa-nadal-nie-ma-bezpieczenstwa-energetycznego,186738.html
+      Query : "green hydrogen" production company project award
+
+[195] 2026-03-11  |  livemint.com
+      Title : Trump announces Reliance investment in new US refinery , Mukesh Ambani firm stays silent
+      URL   : https://www.livemint.com/companies/news/reliance-industries-america-first-refinery-deal-trump-announcement-skepticism-ambani-11773240098000.html
+      Query : "green hydrogen" project announced company
+
+[196] 2026-03-11  |  fool.com
+      Title : Buying Plug Power Taught Me a Costly Lesson
+      URL   : https://www.fool.com/investing/2026/03/11/buying-plug-power-taught-me-a-costly-lesson/?source=iedfolrf0000001
+      Query : "green hydrogen" project announced company
+
+[197] 2026-03-11  |  politika.rs
+      Title : Завршена модернизација Рафинерије нафте Ријека
+      URL   : https://www.politika.rs/scc/clanak/738077/zavrsena-modernizacija-rafinerije-nafte-rijeka
+      Query : "green hydrogen" project announced company
+
+[198] 2026-03-11  |  bankier.pl
+      Title : Należąca do Grupy MOL chorwacka INA zakończyła modernizację rafinerii w Rijece
+      URL   : https://www.bankier.pl/wiadomosc/Nalezaca-do-Grupy-MOL-chorwacka-INA-zakonczyla-modernizacje-rafinerii-w-Rijece-9096429.html
+      Query : "green hydrogen" project announced company
+
+[199] 2026-03-11  |  poslovni.hr
+      Title : Rafinerija u Ligi prvaka - najveća investicija koju je Ina realizirala
+      URL   : https://www.poslovni.hr/hrvatska/rafinerija-u-ligi-prvaka-najveca-investicija-koju-je-ina-realizirala-4527025
+      Query : "green hydrogen" project announced company
+
+[200] 2026-03-11  |  tickerreport.com
+      Title : Top Hydrogen Stocks Worth Watching – March 11th
+      URL   : https://www.tickerreport.com/banking-finance/13375440/top-hydrogen-stocks-worth-watching-march-11th.html
+      Query : "green hydrogen" electrolyzer company project
+
+[201] 2026-03-11  |  dailypolitical.com
+      Title : Top Hydrogen Stocks Worth Watching – March 11th
+      URL   : https://www.dailypolitical.com/2026/03/11/top-hydrogen-stocks-worth-watching-march-11th.html
+      Query : "green hydrogen" electrolyzer company project
+
+[202] 2026-03-11  |  manilatimes.net
+      Title : Agfa - Gevaert Group in 2025 : strong Q4 profitability and free cash flow - good step - up in FY profitability in HealthCare IT and Digital Print & Chemicals
+      URL   : https://www.manilatimes.net/2026/03/11/tmt-newswire/globenewswire/agfa-gevaert-group-in-2025-strong-q4-profitability-and-free-cash-flow-good-step-up-in-fy-profitability-in-healthcare-it-and-digital-print-chemicals/2297601
+      Query : "green hydrogen" electrolyzer company project
+
+[203] 2026-03-11  |  rigzone.com
+      Title : Repsol Focuses on US for Short - Term Upstream Growth
+      URL   : https://www.rigzone.com/news/repsol_focuses_on_us_for_shortterm_upstream_growth-11-mar-2026-183179-article/
+      Query : "hydrogen" electrolyzer company commissioned announced
+
+[204] 2026-03-10  |  newkerala.com
+      Title : Delaware Seeks Stronger Economic Ties with India After Trade Mission
+      URL   : https://www.newkerala.com/news/a/delaware-courts-indian-firms-after-guv-matt-meyers-124.htm
+      Query : "green hydrogen" project announced company
+
+[205] 2026-03-10  |  prokerala.com
+      Title : Delaware courts Indian firms after Guv Matt Meyer India visit
+      URL   : https://www.prokerala.com/news/articles/a1737659.html
+      Query : "green hydrogen" project announced company
+
+[206] 2026-03-10  |  ianslive.in
+      Title : Delaware courts Indian firms after Guv Matt Meyer India visit
+      URL   : https://ianslive.in/delaware-courts-indian-firms-after-guv-matt-meyers-india-visit--20260310042104
+      Query : "green hydrogen" project announced company
+
+[207] 2026-03-10  |  cen.acs.org
+      Title : March 10 Business Watch : Syngenta ends paraquat production ; Moderna settles lipid patent case
+      URL   : https://cen.acs.org/business/March-10-Business-Watch-Syngenta/104/web/2026/03
+      Query : "green hydrogen" company "final investment decision"
+
+[208] 2026-03-08  |  news.cnfol.com
+      Title : 氢能战略高度再升级 行业出海潮正盛 绿色燃料渗透率或持续增长 _ 证券要闻 _ 财经 _ 中金在线
+      URL   : http://news.cnfol.com/zhengquanyaowen/20260308/32052409.shtml
+      Query : "green hydrogen" company contract signed project
+
+[209] 2026-03-07  |  mankatofreepress.com
+      Title : Solar - powered hydrogen plant planned for Mankato
+      URL   : https://www.mankatofreepress.com/news/local_news/solar-powered-hydrogen-plant-planned-for-mankato/article_78f60fed-a465-4fca-92cb-2dd6f7c2c254.html
+      Query : "green hydrogen" electrolyzer company project
+
+[210] 2026-03-07  |  stcn.com
+      Title : 绿色燃料 ， 细分赛道曝光 ， 这些概念股机构扎堆关注
+      URL   : https://www.stcn.com/article/detail/3665993.html
+      Query : "green hydrogen" company contract signed project
+
+[211] 2026-03-06  |  myedmondsnews.com
+      Title : Demolition of last Northwest aluminum smelter signals end of an industrial era
+      URL   : https://myedmondsnews.com/2026/03/529652/
+      Query : "green hydrogen" project announced company
+
+[212] 2026-03-06  |  pr-inside.com
+      Title : CHAR Technologies Announces Increase to C$ 3 . 97M and Closing of Book ...
+      URL   : https://www.pr-inside.com/char-technologies-announces-increase-to-c-3-97m-and-closing-of-book-r5172177.htm
+      Query : "green hydrogen" project announced company
+
+[213] 2026-03-06  |  torontotelegraph.com
+      Title : CHAR Technologies Announces Increase to C$ 3 . 97M and Closing of Book on Previously Announced Private Placement
+      URL   : http://www.torontotelegraph.com/news/278905784/char-technologies-announces-increase-to-c-397m-and-closing-of-book-on-previously-announced-private-placement
+      Query : "green hydrogen" project announced company
+
+[214] 2026-03-06  |  malaysiasun.com
+      Title : Envision Energy Completes Largest Non - Project Offshore Syndicated Financing with USD 600 Million Sustainability - Linked Loan
+      URL   : http://www.malaysiasun.com/news/278905602/envision-energy-completes-largest-non-project-offshore-syndicated-financing-with-usd-600-million-sustainability-linked-loan
+      Query : "green hydrogen" project announced company
+
+[215] 2026-03-06  |  australiannews.net
+      Title : Envision Energy Completes Largest Non - Project Offshore Syndicated Financing with USD 600 Million Sustainability - Linked Loan
+      URL   : http://www.australiannews.net/news/278905602/envision-energy-completes-largest-non-project-offshore-syndicated-financing-with-usd-600-million-sustainability-linked-loan
+      Query : "green hydrogen" project announced company
+
+[216] 2026-03-06  |  asiabulletin.com
+      Title : Envision Energy Completes Largest Non - Project Offshore Syndicated Financing with USD 600 Million Sustainability - Linked Loan
+      URL   : http://www.asiabulletin.com/news/278905602/envision-energy-completes-largest-non-project-offshore-syndicated-financing-with-usd-600-million-sustainability-linked-loan
+      Query : "green hydrogen" project announced company
+
+[217] 2026-03-06  |  manilatimes.net
+      Title : Envision Energy Completes Largest Non - Project Offshore Syndicated Financing with USD 600 Million Sustainability - Linked Loan
+      URL   : https://www.manilatimes.net/2026/03/06/tmt-newswire/pr-newswire/envision-energy-completes-largest-non-project-offshore-syndicated-financing-with-usd-600-million-sustainability-linked-loan/2294682
+      Query : "green hydrogen" project announced company
+
+[218] 2026-03-06  |  prnewswire.com
+      Title : Envision Energy Completes Largest Non - Project Offshore Syndicated Financing with USD 600 Million Sustainability - Linked Loan
+      URL   : http://www.prnewswire.com/news-releases/envision-energy-completes-largest-non-project-offshore-syndicated-financing-with-usd-600-million-sustainability-linked-loan-302706578.html
+      Query : "green hydrogen" project announced company
+
+[219] 2026-03-06  |  pv-magazine.com
+      Title : The Hydrogen Stream : BP and Iberdrola near Spain largest H₂ project – pv magazine International
+      URL   : https://www.pv-magazine.com/2026/03/06/the-hydrogen-stream-bp-and-iberdrola-set-to-commission-spains-largest-project/
+      Query : "green hydrogen" electrolyzer company project
+
+[220] 2026-03-06  |  dailypolitical.com
+      Title : Promising Hydrogen Stocks To Watch Now – March 5th
+      URL   : https://www.dailypolitical.com/2026/03/06/promising-hydrogen-stocks-to-watch-now-march-5th.html
+      Query : "green hydrogen" electrolyzer company project
+
+[221] 2026-03-06  |  markets.financialcontent.com
+      Title : FinancialContent - A New Guard and a Greener Bottom Line : Plug Power Pivot to Profitability
+      URL   : https://markets.financialcontent.com/stocks/article/marketminute-2026-3-6-a-new-guard-and-a-greener-bottom-line-plug-powers-pivot-to-profitability
+      Query : "green hydrogen" electrolyzer company project
+
+[222] 2026-03-06  |  finance.eastmoney.com
+      Title : 3月6日晚间沪深上市公司重大事项公告最新快递 _ 东方财富网
+      URL   : https://finance.eastmoney.com/a/202603063664678495.html
+      Query : "green hydrogen" company contract signed project
+
+[223] 2026-03-06  |  stock.caijing.com.cn
+      Title : 东华科技与再生能源签署20 . 26亿元绿氨项目总承包合同 _ 上市公司 _ 资本市场 _ 财经网
+      URL   : http://stock.caijing.com.cn/20260306/5145190.shtml
+      Query : "green hydrogen" company contract signed project
+
+[224] 2026-03-06  |  cfi.net.cn
+      Title : 东华科技 ( 002140 ): 东华科技关于与再生绿氢能源 （ 内蒙古 ） 有限公司签署年产80万吨风光氢氨一体化项目一期一阶段绿氨工程EPC总承包合同 - CFi . CN 中财网
+      URL   : http://www.cfi.net.cn/p20260306000727.html
+      Query : "green hydrogen" company contract signed project
+
+[225] 2026-03-06  |  163.com
+      Title : 两会首提未来能源 ！ 绿电氢能标的梳理
+      URL   : https://www.163.com/dy/article/KNBPV3E40519AFN9.html
+      Query : "green hydrogen" company contract signed project
+
+[226] 2026-03-05  |  prnewswire.com
+      Title : Pomerantz Law Firm Announces the Filing of a Class Action Against Plug Power Inc . and Certain Officers
+      URL   : http://www.prnewswire.com/news-releases/pomerantz-law-firm-announces-the-filing-of-a-class-action-against-plug-power-inc-and-certain-officers--plug-302705923.html
+      Query : "green hydrogen" project announced company
+
+[227] 2026-03-05  |  hydrogenfuelnews.com
+      Title : Green Hydrogen : Nel ASA Posts Record Order Intake Despite Q4 Losses – Hydrogen Fuel News
+      URL   : https://www.hydrogenfuelnews.com/green-hydrogen-nel-asa-posts-record-order-intake-despite-q4-losses/8575146/
+      Query : "green hydrogen" project announced company
+
+[228] 2026-03-05  |  renewableenergymagazine.com
+      Title : Joint Venture between bp and Iberdrola reaches final construction phase of largest green hydrogen plant in Spain
+      URL   : https://www.renewableenergymagazine.com/hydrogen/joint-venture-jv-between-bp-and-iberdrola-20260305
+      Query : "green hydrogen" project announced company
+
+[229] 2026-03-05  |  themarketsdaily.com
+      Title : Promising Hydrogen Stocks To Watch Now – March 5th
+      URL   : https://www.themarketsdaily.com/2026/03/05/promising-hydrogen-stocks-to-watch-now-march-5th.html
+      Query : "green hydrogen" electrolyzer company project
+
+[230] 2026-03-05  |  moneylife.in
+      Title : Waaree Has ₹60 , 000 Crore Order - book but Faces Hurdles in Transmission
+      URL   : https://moneylife.in/article/waaree-has-60000-crore-orderbook-but-faces-hurdles-in-transmission/79849.html
+      Query : "green hydrogen" company contract signed project
+
+[231] 2026-03-04  |  ibtimes.com
+      Title : Plug Power Inc . ( PLUG ) Shares Surge More Than 23 % on Strong Q4 Earnings , New CEO Appointment
+      URL   : https://www.ibtimes.com/plug-power-inc-plug-shares-surge-more-23-strong-q4-earnings-new-ceo-appointment-3798295
+      Query : "green hydrogen" project announced company
+
+[232] 2026-03-04  |  ibtimes.com.au
+      Title : Plug Power Inc . ( PLUG ) Shares Surge More Than 23 % on Strong Q4 Earnings , New CEO Appointment
+      URL   : https://www.ibtimes.com.au/plug-power-inc-plug-shares-surge-more-23-strong-q4-earnings-new-ceo-appointment-1862610
+      Query : "green hydrogen" project announced company
+
+[233] 2026-03-04  |  biz.heraldcorp.com
+      Title : 롯데정밀화학 , 세계 최초 그린 암모니아 상업 도입
+      URL   : https://biz.heraldcorp.com/article/10686431
+      Query : "green hydrogen" project announced company
+
+[234] 2026-03-04  |  renewableenergymagazine.com
+      Title : Moeve Reaches FID to Begin Construction of Southern Europe ? s Largest Green Hydrogen Project
+      URL   : https://www.renewableenergymagazine.com/hydrogen/moeve-reaches-the-fid-to-begin-construction-20260304
+      Query : "green hydrogen" company "final investment decision"
+
+[235] 2026-03-03  |  theglobeandmail.com
+      Title : B . C . pulp mill puts green hydrogen to the test
+      URL   : https://www.theglobeandmail.com/business/industry-news/property-report/article-bc-pulp-mill-puts-green-hydrogen-to-the-test/
+      Query : "green hydrogen" project announced company
+
+[236] 2026-03-03  |  theglobeandmail.com
+      Title : EverWind lands financing for Nova Scotia wind and hydrogen projects
+      URL   : https://www.theglobeandmail.com/business/article-everwind-financing-wind-hydrogen-projects-nova-scotia/
+      Query : "green hydrogen" project announced company
+
+[237] 2026-03-03  |  cbc.ca
+      Title : American investment in Everwind to kickstart buildout of first 4 wind farms
+      URL   : https://www.cbc.ca/news/canada/nova-scotia/american-investment-in-everwind-to-kickstart-buildout-of-first-4-wind-farms-9.7111784
+      Query : "green hydrogen" project announced company
+
+[238] 2026-03-03  |  niagarafallsreview.ca
+      Title : EverWind lands more than $240M in financing for N . S . wind and hydrogen projects
+      URL   : https://www.niagarafallsreview.ca/news/canada/everwind-lands-more-than-240m-in-financing-for-n-s-wind-and-hydrogen-projects/article_b750115a-1481-52db-9517-14bca1680967.html
+      Query : "green hydrogen" project announced company
+
+[239] 2026-03-03  |  winnipegfreepress.com
+      Title : EverWind lands more than $240M in financing for N . S . wind and hydrogen projects – Winnipeg Free Press
+      URL   : https://www.winnipegfreepress.com/business/2026/03/03/everwind-lands-more-than-240m-in-financing-for-n-s-wind-and-hydrogen-projects
+      Query : "green hydrogen" project announced company
+
+[240] 2026-03-03  |  manilatimes.net
+      Title : EverWind Secures US$175 Million Strategic Investment from Nuveen to Advance Largest Atlantic Canadian Clean Energy Platform
+      URL   : https://www.manilatimes.net/2026/03/03/tmt-newswire/globenewswire/everwind-secures-us175-million-strategic-investment-from-nuveen-to-advance-largest-atlantic-canadian-clean-energy-platform/2291792
+      Query : "green hydrogen" project announced company
+
+[241] 2026-03-03  |  manilatimes.net
+      Title : EverWind Secures US$175 Million Strategic Investment from Nuveen to Advance Largest Atlantic Canadian Clean Energy Platform
+      URL   : https://www.manilatimes.net/2026/03/03/tmt-newswire/globenewswire/everwind-secures-us175-million-strategic-investment-from-nuveen-to-advance-largest-atlantic-canadian-clean-energy-platform/2291791
+      Query : "green hydrogen" project announced company
+
+[242] 2026-03-03  |  manilatimes.net
+      Title : EverWind Secures US$175 Million Strategic Investment from Nuveen to Advance Largest Atlantic Canadian Clean Energy Platform
+      URL   : https://www.manilatimes.net/2026/03/03/tmt-newswire/globenewswire/everwind-secures-us175-million-strategic-investment-from-nuveen-to-advance-largest-atlantic-canadian-clean-energy-platform/2291793
+      Query : "green hydrogen" project announced company
+
+[243] 2026-03-03  |  cp24.com
+      Title : Hydrogen outfit in Newfoundland seeks creditor protection
+      URL   : https://www.cp24.com/news/canada/2026/03/02/hydrogen-outfit-seeks-creditor-protection-after-nl-vows-to-take-back-crown-land/
+      Query : "green hydrogen" project announced company
+
+[244] 2026-03-03  |  theindianawaaz.com
+      Title : Tata Motors to Deploy 40 Green Hydrogen Heavy - Duty Trucks to V . O . Chidambaranar Port – The Indian Awaaz
+      URL   : https://theindianawaaz.com/tata-motors-to-deploy-40-green-hydrogen-heavy-duty-trucks-to-v-o-chidambaranar-port/
+      Query : "green hydrogen" electrolyzer company project
+
+[245] 2026-03-03  |  maritimeprofessional.com
+      Title : DRIFT Energy , Enapter to Develop Marinized Electrolyzer Technology for Offshore Hydrogen
+      URL   : http://www.maritimeprofessional.com/news/drift-energy-enapter-develop-marinized-416380
+      Query : "green hydrogen" electrolyzer company project
+
+[246] 2026-03-03  |  marinelink.com
+      Title : DRIFT Energy , Enapter To Develop Marinized Electrolyzer
+      URL   : https://www.marinelink.com/news/drift-energy-enapter-develop-marinized-536429
+      Query : "green hydrogen" electrolyzer company project
+
+[247] 2026-03-02  |  lrt.lt
+      Title : Vaičiūnas : naujas mokestis gaminantiems vartotojams esminės neigiamos įtakos neturės
+      URL   : https://www.lrt.lt/naujienos/verslas/4/2855159/vaiciunas-naujas-mokestis-gaminantiems-vartotojams-esmines-neigiamos-itakos-netures
+      Query : "green hydrogen" project announced company
+
+[248] 2026-03-02  |  markets.financialcontent.com
+      Title : FinancialContent - The Hydrogen Crossroads : A Deep Dive into Plug Power ( PLUG ) in 2026
+      URL   : https://markets.financialcontent.com/stocks/article/finterra-2026-3-2-the-hydrogen-crossroads-a-deep-dive-into-plug-power-plug-in-2026
+      Query : "green hydrogen" electrolyzer company project
+
+[249] 2026-03-02  |  hy.stock.cnfol.com
+      Title : 中国天楹绿色甲醇项目投产在即 首个里程碑式国际订单落地迎发展新局 _ 科技 _ 行业 _ 中金在线
+      URL   : http://hy.stock.cnfol.com/dianzixinxijishu/20260302/32036964.shtml
+      Query : "green hydrogen" company contract signed project
+
+[250] 2026-03-02  |  finance.eastmoney.com
+      Title : 绿色氢氨醇产业再迎补贴 _ 东方财富网
+      URL   : https://finance.eastmoney.com/a/202603023657836259.html
+      Query : "green hydrogen" company expansion new plant
+
+[251] 2026-03-01  |  fnp.de
+      Title : Wie eine Kröte Berlins Industriepolitik ausbremste – und Bayern jetzt profitiert
+      URL   : http://www.fnp.de/wirtschaft/wie-eine-kroete-berlins-industriepolitik-ausbremste-und-bayern-jetzt-profitiert-zr-94191784.html
+      Query : "green hydrogen" project announced company
+
+[252] 2026-03-01  |  op-online.de
+      Title : Wie eine Kröte Berlins Industriepolitik ausbremste – und Bayern jetzt profitiert
+      URL   : http://www.op-online.de/wirtschaft/wie-eine-kroete-berlins-industriepolitik-ausbremste-und-bayern-jetzt-profitiert-zr-94191784.html
+      Query : "green hydrogen" project announced company
+
+[253] 2026-03-01  |  soester-anzeiger.de
+      Title : Wie eine Kröte Berlins Industriepolitik ausbremste – und Bayern jetzt profitiert
+      URL   : http://www.soester-anzeiger.de/wirtschaft/wie-eine-kroete-berlins-industriepolitik-ausbremste-und-bayern-jetzt-profitiert-zr-94191784.html
+      Query : "green hydrogen" project announced company
+
+[254] 2026-03-01  |  schwaebische-post.de
+      Title : Wie eine Kröte Berlins Industriepolitik ausbremste – und Bayern jetzt profitiert
+      URL   : http://www.schwaebische-post.de/welt/wirtschaft/wie-eine-kroete-berlins-industriepolitik-ausbremste-und-bayern-jetzt-profitiert-zr-94191784.html
+      Query : "green hydrogen" project announced company
+
+[255] 2026-03-01  |  kreiszeitung.de
+      Title : Wie eine Kröte Berlins Industriepolitik ausbremste – und Bayern jetzt profitiert
+      URL   : http://www.kreiszeitung.de/wirtschaft/wie-eine-kroete-berlins-industriepolitik-ausbremste-und-bayern-jetzt-profitiert-zr-94191784.html
+      Query : "green hydrogen" project announced company
+
+[256] 2026-03-01  |  az-online.de
+      Title : Wie eine Kröte Berlins Industriepolitik ausbremste – und Bayern jetzt profitiert
+      URL   : https://www.az-online.de/wirtschaft/wie-eine-kroete-berlins-industriepolitik-ausbremste-und-bayern-jetzt-profitiert-zr-94191784.html
+      Query : "green hydrogen" project announced company
+
+[257] 2026-03-01  |  kreiszeitung.de
+      Title : Wie eine Kröte Berlins Industriepolitik ausbremste – und Bayern jetzt profitiert
+      URL   : https://www.kreiszeitung.de/wirtschaft/wie-eine-kroete-berlins-industriepolitik-ausbremste-und-bayern-jetzt-profitiert-zr-94191784.html
+      Query : "green hydrogen" project announced company
+
+[258] 2026-03-01  |  tz.de
+      Title : Wie eine Kröte Berlins Industriepolitik ausbremste – und Bayern jetzt profitiert
+      URL   : http://www.tz.de/wirtschaft/wie-eine-kroete-berlins-industriepolitik-ausbremste-und-bayern-jetzt-profitiert-zr-94191784.html
+      Query : "green hydrogen" project announced company
+
+[259] 2026-03-01  |  hna.de
+      Title : Wie eine Kröte Berlins Industriepolitik ausbremste – und Bayern jetzt profitiert
+      URL   : https://www.hna.de/wirtschaft/wie-eine-kroete-berlins-industriepolitik-ausbremste-und-bayern-jetzt-profitiert-zr-94191784.html
+      Query : "green hydrogen" project announced company
+
+[260] 2026-03-01  |  merkur.de
+      Title : Wie eine Kröte Berlins Industriepolitik ausbremste – und Bayern jetzt profitiert
+      URL   : http://www.merkur.de/wirtschaft/wie-eine-kroete-berlins-industriepolitik-ausbremste-und-bayern-jetzt-profitiert-zr-94191784.html
+      Query : "green hydrogen" project announced company
+
+[261] 2026-03-01  |  az-online.de
+      Title : Wie eine Kröte Berlins Industriepolitik ausbremste – und Bayern jetzt profitiert
+      URL   : http://www.az-online.de/wirtschaft/wie-eine-kroete-berlins-industriepolitik-ausbremste-und-bayern-jetzt-profitiert-zr-94191784.html
+      Query : "green hydrogen" project announced company
+
+[262] 2026-03-01  |  come-on.de
+      Title : Wie eine Kröte Berlins Industriepolitik ausbremste – und Bayern jetzt profitiert
+      URL   : http://www.come-on.de/wirtschaft/wie-eine-kroete-berlins-industriepolitik-ausbremste-und-bayern-jetzt-profitiert-zr-94191784.html
+      Query : "green hydrogen" project announced company
+
+[263] 2026-03-01  |  tech.china.com
+      Title : 中国天楹绿色甲醇项目投产在即 首个里程碑式国际订单落地迎发展新局 _ 中华网
+      URL   : https://tech.china.com/articles/20260301/202603011816927.html
+      Query : "green hydrogen" company contract signed project
+
+[264] 2026-03-01  |  sc.stock.cnfol.com
+      Title : 每周股票复盘 ： 中国天楹 （ 000035 ） 河内项目扩建获批复产在即 _ 股市要闻 _ 市场 _ 中金在线
+      URL   : http://sc.stock.cnfol.com/gushiyaowen/20260301/32035573.shtml
+      Query : "green hydrogen" company expansion new plant
+
+[265] 2026-02-27  |  delfi.lt
+      Title : В Вильнюсе строят водородный завод : первые автобусы на этом топливе - уже осенью
+      URL   : https://www.delfi.lt/ru/news/economy/v-vilnyuse-stroyat-vodorodnyy-zavod-pervye-avtobusy-na-zelenom-toplive-poyavyatsya-na-ulicah-osenyu-120217572
+      Query : "green hydrogen" project announced company
+
+[266] 2026-02-27  |  kauno.diena.lt
+      Title : Vilniuje dygsta vandenilio gamykla – švarus kuras jau rudenį varys dalį sostinės autobusų
+      URL   : https://kauno.diena.lt/naujienos/vilnius/miesto-pulsas/vilniuje-dygsta-vandenilio-gamykla-svarus-kuras-jau-rudeni-varys-dali-sostines-autobusu-1744492
+      Query : "green hydrogen" project announced company
+
+[267] 2026-02-27  |  pb.pl
+      Title : Miliardowa inwestycja Hyundai w Korei Południowej . Powstanie miasto przyszłości oparte na AI i wodorze
+      URL   : https://www.pb.pl/miliardowa-inwestycja-hyundai-w-korei-poludniowej-powstanie-miasto-przyszlosci-oparte-na-ai-i-wodorze-1257145
+      Query : "green hydrogen" project announced company
+
+[268] 2026-02-27  |  thehindubusinessline.com
+      Title : Stock Market Live Feb 27 : Sensex , Nifty set for cautious start amid Iran tensions and weak global cues
+      URL   : https://www.thehindubusinessline.com/markets/share-market-nifty-sensex-live-updates-27th-february-2026/article70680076.ece
+      Query : "green hydrogen" company contract signed project
+
+[269] 2026-02-27  |  muswellbrookchronicle.com.au
+      Title : Homecoming Queen : Mary to begin state visit at Uluru
+      URL   : https://www.muswellbrookchronicle.com.au/story/9186001/homecoming-queen-mary-to-begin-state-visit-at-uluru/
+      Query : "green hydrogen" company "final investment decision"
+
+[270] 2026-02-27  |  westernadvocate.com.au
+      Title : Homecoming Queen : Mary to begin state visit at Uluru
+      URL   : https://www.westernadvocate.com.au/story/9186001/homecoming-queen-mary-to-begin-state-visit-at-uluru/
+      Query : "green hydrogen" company "final investment decision"
+
+[271] 2026-02-27  |  theleader.com.au
+      Title : Homecoming Queen : Mary to begin state visit at Uluru
+      URL   : https://www.theleader.com.au/story/9186001/homecoming-queen-mary-to-begin-state-visit-at-uluru/
+      Query : "green hydrogen" company "final investment decision"
+
+[272] 2026-02-27  |  armidaleexpress.com.au
+      Title : Homecoming Queen : Mary to begin state visit at Uluru
+      URL   : https://www.armidaleexpress.com.au/story/9186001/homecoming-queen-mary-to-begin-state-visit-at-uluru/
+      Query : "green hydrogen" company "final investment decision"
+
+[273] 2026-02-27  |  singletonargus.com.au
+      Title : Homecoming Queen : Mary to begin state visit at Uluru
+      URL   : https://www.singletonargus.com.au/story/9186001/homecoming-queen-mary-to-begin-state-visit-at-uluru/
+      Query : "green hydrogen" company "final investment decision"
+
+[274] 2026-02-27  |  goulburnpost.com.au
+      Title : Homecoming Queen : Mary to begin state visit at Uluru
+      URL   : https://www.goulburnpost.com.au/story/9186001/homecoming-queen-mary-to-begin-state-visit-at-uluru/
+      Query : "green hydrogen" company "final investment decision"
+
+[275] 2026-02-27  |  dailyliberal.com.au
+      Title : Homecoming Queen : Mary to begin state visit at Uluru
+      URL   : https://www.dailyliberal.com.au/story/9186001/homecoming-queen-mary-to-begin-state-visit-at-uluru/
+      Query : "green hydrogen" company "final investment decision"
+
+[276] 2026-02-27  |  moreechampion.com.au
+      Title : Homecoming Queen : Mary to begin state visit at Uluru
+      URL   : https://www.moreechampion.com.au/story/9186001/homecoming-queen-mary-to-begin-state-visit-at-uluru/
+      Query : "green hydrogen" company "final investment decision"
+
+[277] 2026-02-27  |  northweststar.com.au
+      Title : Homecoming Queen : Mary to begin state visit at Uluru
+      URL   : https://www.northweststar.com.au/story/9186001/homecoming-queen-mary-to-begin-state-visit-at-uluru/
+      Query : "green hydrogen" company "final investment decision"
+
+[278] 2026-02-27  |  theadvocate.com.au
+      Title : Homecoming Queen : Mary to begin state visit at Uluru
+      URL   : https://www.theadvocate.com.au/story/9186001/homecoming-queen-mary-to-begin-state-visit-at-uluru/
+      Query : "green hydrogen" company "final investment decision"
+
+[279] 2026-02-27  |  begadistrictnews.com.au
+      Title : Homecoming Queen : Mary to begin state visit at Uluru
+      URL   : https://www.begadistrictnews.com.au/story/9186001/homecoming-queen-mary-to-begin-state-visit-at-uluru/
+      Query : "green hydrogen" company "final investment decision"
+
+[280] 2026-02-27  |  illawarramercury.com.au
+      Title : Homecoming Queen : Mary to begin state visit at Uluru
+      URL   : https://www.illawarramercury.com.au/story/9186001/homecoming-queen-mary-to-begin-state-visit-at-uluru/
+      Query : "green hydrogen" company "final investment decision"
+
+[281] 2026-02-27  |  bordermail.com.au
+      Title : Homecoming Queen : Mary to begin state visit at Uluru
+      URL   : https://www.bordermail.com.au/story/9186001/homecoming-queen-mary-to-begin-state-visit-at-uluru/
+      Query : "green hydrogen" company "final investment decision"
+
+[282] 2026-02-27  |  ulladullatimes.com.au
+      Title : Homecoming Queen : Mary to begin state visit at Uluru
+      URL   : https://www.ulladullatimes.com.au/story/9186001/homecoming-queen-mary-to-begin-state-visit-at-uluru/
+      Query : "green hydrogen" company "final investment decision"
+
+[283] 2026-02-27  |  tmtpost.com
+      Title : 超级红利风口来了 ， 中国企业如何摘取又一个  工业皇冠上的明珠 ？- 钛媒体官方网站
+      URL   : https://www.tmtpost.com/7891202.html
+      Query : "green hydrogen" company expansion new plant
+
+[284] 2026-02-26  |  thehindu.com
+      Title : From the ashes , emerges a green idea at Brahmapuram
+      URL   : https://www.thehindu.com/news/national/kerala/from-the-ashes-emerges-a-green-idea-at-brahmapuram/article70678949.ece
+      Query : "green hydrogen" company contract signed project
+
+[285] 2026-02-25  |  ibtimes.co.in
+      Title : Can Utility Global Change India Steel Future ?
+      URL   : https://www.ibtimes.co.in/can-utility-global-change-indias-steel-future-898635
+      Query : "green hydrogen" project announced company
+
+[286] 2026-02-25  |  kurier.at
+      Title : Grüner Treibstoff aus Hallein wird mit 100 Mio . Euro gefördert
+      URL   : https://kurier.at/wirtschaft/gruen-treibstoff-hallein-foerderung-austrocel-verbund-methanol/403134523
+      Query : "green hydrogen" project announced company
+
+[287] 2026-02-25  |  jc.uol.com.br
+      Title : A fantástica fábrica de produtos financeiros sem lastro real criada por Daniel Vorcaro e o seu Banco Máster
+      URL   : https://jc.uol.com.br/colunas/jc-negocios/2026/02/25/a-fantastica-fabrica-de-produtos-financeiros-sem-lastro-real-criada-por-daniel-vorcaro-e-o-seu-banco-master.html
+      Query : "green hydrogen" project announced company
+
+[288] 2026-02-25  |  stcn.com
+      Title : 公告精选 ： 海光信息一季度净利润同比预增23 % 42 %； 川金诺提示风险
+      URL   : https://www.stcn.com/article/detail/3650122.html
+      Query : "green hydrogen" company contract signed project
+
+[289] 2026-02-24  |  timesofindia.indiatimes.com
+      Title : UP signs MoUs for data centre , township in NCR | Noida News
+      URL   : https://timesofindia.indiatimes.com/city/noida/up-signs-mous-for-data-centre-township-in-ncr/articleshow/128727362.cms
+      Query : "green hydrogen" project announced company
+
+[290] 2026-02-24  |  ibtimes.com.au
+      Title : Plug Power ( PLUG ) Stock Hovers Near $1 . 84 Amid Cash Burn Concerns , Awaits Q4 2025 Earnings on March 2 , 2026
+      URL   : https://www.ibtimes.com.au/plug-power-plug-stock-hovers-near-184-amid-cash-burn-concerns-awaits-q4-2025-earnings-march-1862026
+      Query : "green hydrogen" electrolyzer company project
+
+[291] 2026-02-24  |  electropages.com
+      Title : From Water to Watts : How Electrolyzers and Fuel Cells Enable the Hydrogen Economy
+      URL   : https://www.electropages.com/blog/2026/02/water-watts-electrolyzers-fuel-cells-are-muscle-behind-hydrogen-revolution
+      Query : "green hydrogen" electrolyzer company project
+
+[292] 2026-02-23  |  pr-inside.com
+      Title : Pomerantz LLP Moves to File Class Action Lawsuit Against Plug Power ...
+      URL   : https://www.pr-inside.com/pomerantz-llp-moves-to-file-class-action-lawsuit-against-plug-power-r5169841.htm
+      Query : "green hydrogen" project announced company
+
+[293] 2026-02-23  |  fool.com
+      Title : Plug Power Stock : Dead , or a Future Clean - Energy Beast in the Making ?
+      URL   : https://www.fool.com/investing/2026/02/23/plug-power-stock-dead-or-a-future-clean-energy-bea/
+      Query : "green hydrogen" electrolyzer company project
+
+[294] 2026-02-23  |  themarketsdaily.com
+      Title : Hydrogen Stocks Worth Watching – February 20th
+      URL   : https://www.themarketsdaily.com/2026/02/23/hydrogen-stocks-worth-watching-february-20th.html
+      Query : "green hydrogen" electrolyzer company project
+
+[295] 2026-02-20  |  pr-inside.com
+      Title : Pomerantz LLP Brings Class Action Against Plug Power Inc .– PLUG
+      URL   : https://www.pr-inside.com/pomerantz-llp-brings-class-action-against-plug-power-inc-plug-r5169398.htm
+      Query : "green hydrogen" project announced company
+
+[296] 2026-02-20  |  hydrocarbonprocessing.com
+      Title : HIF Global and German eFuel One GmbH sign HoA for e - methanol offtake
+      URL   : http://www.hydrocarbonprocessing.com/news/2026/02/hif-global-and-german-efuel-one-gmbh-sign-hoa-for-e-methanol-offtake/
+      Query : "green hydrogen" project announced company
+
+[297] 2026-02-20  |  dn.se
+      Title : Avslöjar : Regeringen ökar fossilexport – efter lobbykampanj
+      URL   : https://www.dn.se/sverige/regeringen-oppnar-for-okad-fossilexport-efter-lobbykampanj-fran-energibolag/
+      Query : "green hydrogen" project announced company
+
+[298] 2026-02-20  |  prnewswire.com
+      Title : Pomerantz Law Firm Announces the Filing of a Class Action Against Plug Power Inc . and Certain Officers
+      URL   : https://www.prnewswire.com/news-releases/pomerantz-law-firm-announces-the-filing-of-a-class-action-against-plug-power-inc-and-certain-officers--plug-302693154.html
+      Query : "green hydrogen" project announced company
+
+[299] 2026-02-20  |  cp24.com
+      Title : Wind - hydrogen : N . L . to chase companies for overdue fees
+      URL   : https://www.cp24.com/news/canada/2026/02/19/nl-vows-to-chase-wind-hydrogen-companies-for-345-million-in-overdue-land-fees/
+      Query : "green hydrogen" project announced company
+
+[300] 2026-02-19  |  keyt.com
+      Title : Attorney General sues Trump Administration over selective energy investment terminations
+      URL   : https://keyt.com/news/california/2026/02/19/attorney-general-sues-trump-administration-over-selective-energy-investment-terminations/
+      Query : "green hydrogen" project announced company
+
+[301] 2026-02-19  |  investegate.co.uk
+      Title : Acquisition Funding of Oil Production in Angola | Company Announcement
+      URL   : https://www.investegate.co.uk/announcement/rns/chariot-limited--char/acquisition-funding-of-oil-production-in-angola/9439010
+      Query : "green hydrogen" project announced company
+
+[302] 2026-02-19  |  livemint.com
+      Title : Macquarie , Blackstone among bidders for Welspun green arm
+      URL   : https://www.livemint.com/companies/macquarie-blackstone-among-bidders-for-welspun-s-green-arm-11771415293086.html
+      Query : "green hydrogen" company expansion new plant
+
+[303] 2026-02-18  |  powermag.com
+      Title : Utah  Gigasite  Data Center Contemplates Solar - Storage Baseload Addition
+      URL   : https://www.powermag.com/utah-gigasite-data-center-contemplates-solar-storage-baseload-addition/
+      Query : "green hydrogen" project announced company
+
+[304] 2026-02-18  |  cen.acs.org
+      Title : Feb . 17 Business Watch : A California soda ash plant to close ; Current Chemicals launches from GE Lighting
+      URL   : https://cen.acs.org/business/Feb-17-Business-Watch-California/104/web/2026/02
+      Query : "green hydrogen" project announced company
+
+[305] 2026-02-18  |  thehindubusinessline.com
+      Title : Stock Market live updates 18th February 2026 : Stock to buy today : Astral ( ₹1 , 646 ) – BUY
+      URL   : https://www.thehindubusinessline.com/markets/share-market-nifty-sensex-live-updates-18th-february-2026/article70643209.ece
+      Query : "green hydrogen" project announced company
+
+[306] 2026-02-17  |  portalsamorzadowy.pl
+      Title : Przedsiębiorcy apelują do radnych . Chcą odblokowania projektu Hydro Sanok
+      URL   : https://www.portalsamorzadowy.pl/gospodarka-komunalna/przedsiebiorcy-apeluja-do-radnych-chca-odblokowania-projektu-hydro-sanok,649188.html
+      Query : "green hydrogen" project announced company
+
+[307] 2026-02-16  |  pr-inside.com
+      Title : Pomerantz LLP Announces The Filing of a Class Action Lawsuit Against ...
+      URL   : https://www.pr-inside.com/pomerantz-llp-announces-the-filing-of-a-class-action-lawsuit-against-r5168532.htm
+      Query : "green hydrogen" project announced company
+
+[308] 2026-02-16  |  ecofinagency.com
+      Title : Green Hydrogen in Africa : What Will It Take to Deliver Jobs ?
+      URL   : https://www.ecofinagency.com/news/1602-52919-green-hydrogen-in-africa-what-will-it-take-to-deliver-jobs
+      Query : "green hydrogen" project announced company
+
+[309] 2026-02-15  |  pr-inside.com
+      Title : Pomerantz LLP Announces Securities Class Action Litigation Against ...
+      URL   : https://www.pr-inside.com/pomerantz-llp-announces-securities-class-action-litigation-against-r5168226.htm
+      Query : "green hydrogen" project announced company
+
+[310] 2026-02-14  |  tradearabia.com:443
+      Title : Acwa Power launches commercial operations at 501MWh Uzbek BESS project
+      URL   : https://tradearabia.com:443/News/389270/Acwa-Power-launches-commercial-operations-at-501MWh-Uzbek-BESS-project/CONS
+      Query : "green hydrogen" project announced company
+
+[311] 2026-02-14  |  tradearabia.com:443
+      Title : Acwa Power launches commercial operations at 501MWh Uzbek BESS project
+      URL   : https://tradearabia.com:443/News/389270/Acwa-Power-launches-commercial-operations-at-501MWh-Uzbek-BESS-project/OGN
+      Query : "green hydrogen" project announced company
+
+[312] 2026-02-14  |  tradearabia.com:443
+      Title : Acwa Power launches commercial operations at 501MWh Uzbek BESS project
+      URL   : https://tradearabia.com:443/News/389270/Acwa-Power-launches-commercial-operations-at-501MWh-Uzbek-BESS-project/IND
+      Query : "green hydrogen" project announced company
+
+[313] 2026-02-13  |  insidermonkey.com
+      Title : Plug Power Inc . ( PLUG ): Strategic Moves in Green Hydrogen and Governance
+      URL   : https://www.insidermonkey.com/blog/plug-power-inc-plug-strategic-moves-in-green-hydrogen-and-governance-1695201/
+      Query : "green hydrogen" project announced company
+
+[314] 2026-02-13  |  themarketsdaily.com
+      Title : Top Hydrogen Stocks To Follow Now – February 13th
+      URL   : https://www.themarketsdaily.com/2026/02/13/top-hydrogen-stocks-to-follow-now-february-13th.html
+      Query : "green hydrogen" electrolyzer company project
+
+[315] 2026-02-12  |  mondaq.com:443
+      Title : Oil & Gas In 2026 : The Next Chapter In The Energy Economy
+      URL   : https://www.mondaq.com:443/unitedstates/renewables/1743014/oil-gas-in-2026-the-next-chapter-in-the-energy-economy
+      Query : "green hydrogen" project announced company
+
+[316] 2026-02-12  |  renewableenergymagazine.com
+      Title : Revera Energy Secures $150M Facility Upsize to Accelerate Multi - Gigawatt Renewable Development Pipeline
+      URL   : https://www.renewableenergymagazine.com/storage/revera-energy-secures-150m-facility-upsize-to-20260212
+      Query : "green hydrogen" project announced company
+
+[317] 2026-02-11  |  wrkf.org
+      Title : Louisiana bets big on  blue ammonia . Communities along Cancer Alley brace for the cost .
+      URL   : https://www.wrkf.org/2026-02-11/louisiana-bets-big-on-blue-ammonia-communities-along-cancer-alley-brace-for-the-cost
+      Query : "green hydrogen" project announced company
+
+[318] 2026-02-11  |  gtreview.com
+      Title : IEA calls for export credit support as green hydrogen struggles to scale
+      URL   : https://www.gtreview.com/news/sustainability/iea-calls-for-export-credit-support-as-green-hydrogen-struggles-to-scale/
+      Query : "green hydrogen" project announced company
+
+[319] 2026-02-11  |  krvs.org
+      Title : Louisiana bets big on  blue ammonia . Communities along Cancer Alley brace for the cost .
+      URL   : https://www.krvs.org/louisiana-news/2026-02-11/louisiana-bets-big-on-blue-ammonia-communities-along-cancer-alley-brace-for-the-cost
+      Query : "green hydrogen" project announced company
+
+[320] 2026-02-11  |  physicsworld.com
+      Title : Relief  as industrial megaproject in Chile that threatened world darkest skies is cancelled – Physics World
+      URL   : https://physicsworld.com/a/relief-as-industrial-megaproject-in-chile-that-threatened-worlds-darkest-skies-is-cancelled/
+      Query : "green hydrogen" project announced company
+
+[321] 2026-02-11  |  prnewswire.com
+      Title : Metacon publishes Year - end report for 2025
+      URL   : https://www.prnewswire.com/news-releases/metacon-publishes-year-end-report-for-2025-302684789.html
+      Query : "green hydrogen" project announced company
+
+[322] 2026-02-11  |  pr-inside.com
+      Title : Pomerantz Law Firm Announces The Filing of a Class Action Against Plug ...
+      URL   : https://www.pr-inside.com/pomerantz-law-firm-announces-the-filing-of-a-class-action-against-plug-r5167535.htm
+      Query : "green hydrogen" project announced company
+
+[323] 2026-02-10  |  wattsupwiththat.com
+      Title : Climate Change and Energy :   World Leaders in Turmoil
+      URL   : https://wattsupwiththat.com/2026/02/10/climate-change-and-energy-world-leaders-in-turmoil/
+      Query : "green hydrogen" project announced company
+
+[324] 2026-02-10  |  hellenicshippingnews.com
+      Title : Oil & Gas in 2026 : The Next Chapter in the Energy Economy | Hellenic Shipping News Worldwide
+      URL   : https://www.hellenicshippingnews.com/oil-gas-in-2026-the-next-chapter-in-the-energy-economy/
+      Query : "green hydrogen" project announced company
+
+[325] 2026-02-10  |  pr-inside.com
+      Title : Pomerantz LLP Announces Commencement of Class Action Litigation Against ...
+      URL   : https://www.pr-inside.com/pomerantz-llp-announces-commencement-of-class-action-litigation-against-r5167291.htm
+      Query : "green hydrogen" project announced company
+
+[326] 2026-02-10  |  bankier.pl
+      Title : Tak powstaje świat bez zasad . Ekonomista : Kupujemy taniej , a potem się dziwimy
+      URL   : https://www.bankier.pl/wiadomosc/Tak-powstaje-swiat-bez-zasad-Ekonomista-Kupujemy-taniej-a-potem-sie-dziwimy-9081142.html
+      Query : "green hydrogen" company expansion new plant
+
+[327] 2026-02-09  |  jdsupra.com
+      Title : Logistics , Green Hydrogen , And Manufacturing : Investment Considerations In The Suez Canal Economic Zone | DLA Piper
+      URL   : https://www.jdsupra.com/legalnews/logistics-green-hydrogen-and-4349463/
+      Query : "green hydrogen" project announced company
+
+[328] 2026-02-09  |  pr-inside.com
+      Title : Pomerantz LLP Announces The Filing of a Class Action Against Plug Power ...
+      URL   : https://www.pr-inside.com/pomerantz-llp-announces-the-filing-of-a-class-action-against-plug-power-r5167162.htm
+      Query : "green hydrogen" project announced company
+
+[329] 2026-02-09  |  thehindubusinessline.com
+      Title : Stocks to Watch , today : Reliance , Belrise , Bajel , Anant Raj , Stallion India , Go Digit
+      URL   : https://www.thehindubusinessline.com/markets/over-dozen-stocks-including-reliance-belrise-bajel-anant-raj-stallion-india-go-digit-to-hog-limelight-in-todays-trade/article70609464.ece
+      Query : "green hydrogen" project announced company
+
+[330] 2026-02-09  |  pr-inside.com
+      Title : Pomerantz LLP Announces Commencement of Class Action Lawsuit Against ...
+      URL   : https://www.pr-inside.com/pomerantz-llp-announces-commencement-of-class-action-lawsuit-against-r5167109.htm
+      Query : "green hydrogen" project announced company
+
+[331] 2026-02-09  |  neviditelnypes.lidovky.cz
+      Title : NĚMECKO : Tlak zelené ideologie pokračuje . - Neviditelný pes
+      URL   : https://neviditelnypes.lidovky.cz/ekonomika/nemecko-tlak-zelene-ideologie-pokracuje.A260208_122727_p_ekonomika_nef
+      Query : "green hydrogen" project announced company
+
+[332] 2026-02-09  |  baijiahao.baidu.com
+      Title : 关于福建省2025年国民经济和社会发展计划执行情况与2026年国民经济和社会发展计划草案的报告
+      URL   : https://baijiahao.baidu.com/s?id=1856605158421461416
+      Query : "green hydrogen" production company project award
+
+[333] 2026-02-09  |  chuzhou.cn
+      Title : 政府工作报告 _ 本网独家 _ 新闻 _
+      URL   : http://www.chuzhou.cn/2026/0209/522019.shtml
+      Query : "green hydrogen" company expansion new plant
+
+[334] 2026-02-08  |  pr-inside.com
+      Title : Pomerantz LLP Announces Securities Class Action Litigation Against ...
+      URL   : https://www.pr-inside.com/pomerantz-llp-announces-securities-class-action-litigation-against-r5167078.htm
+      Query : "green hydrogen" project announced company
+
+[335] 2026-02-08  |  pr-inside.com
+      Title : Pomerantz LLP Announces Commencement of Class Action Against Plug Power ...
+      URL   : https://www.pr-inside.com/pomerantz-llp-announces-commencement-of-class-action-against-plug-power-r5166995.htm
+      Query : "green hydrogen" project announced company
+
+[336] 2026-02-08  |  forbes.com
+      Title : New South Caucasus - Middle East Peace Pipelines : Azeri - UAE Cooperation
+      URL   : https://www.forbes.com/sites/wesleyhill/2026/02/08/new-south-caucasus-middle-east-peace-pipelines-azeri-uae-cooperation/
+      Query : "green hydrogen" company expansion new plant
+
+[337] 2026-02-07  |  pr-inside.com
+      Title : Pomerantz LLP Announces Securities Class Action Lawsuit Against Plug ...
+      URL   : https://www.pr-inside.com/pomerantz-llp-announces-securities-class-action-lawsuit-against-plug-r5166975.htm
+      Query : "green hydrogen" project announced company
+
+[338] 2026-02-06  |  nga.org
+      Title : Governor Strategies to Align Economic Development and Energy Planning
+      URL   : https://www.nga.org/publications/governor-strategies-to-align-economic-development-and-energy-planning/
+      Query : "green hydrogen" project announced company
+
+[339] 2026-02-06  |  inews.nmgnews.com.cn
+      Title : 两会丨聚焦 攻坚七项工作 提升高质量发展能级 - 新闻中心 - 内蒙古新闻网
+      URL   : https://inews.nmgnews.com.cn/system/2026/02/06/030306156.shtml
+      Query : "green hydrogen" company expansion new plant
+
+[340] 2026-02-05  |  nbr.co.nz
+      Title : Quick Takes of the Week to February 6
+      URL   : https://www.nbr.co.nz/quick-takes/quick-takes-of-the-week-to-february-6/
+      Query : "green hydrogen" project announced company
+
+[341] 2026-02-05  |  wnp.pl
+      Title : Polacy przejmują firmy z Niemiec i united states . Mówi się o potężnych kwotach
+      URL   : https://www.wnp.pl/rynki/tak-polacy-przejmuja-zagraniczne-firmy-celujemy-glownie-w-dwa-kraje,1029646.html
+      Query : "green hydrogen" project announced company
+
+[342] 2026-02-05  |  tradearabia.com:443
+      Title : Singapore Meranti Green Steel secures offtake for Duqm HBI plant
+      URL   : https://tradearabia.com:443/News/388880/Singapore
+      Query : "green hydrogen" project announced company
+
+[343] 2026-02-05  |  africanenergychamber.africa-newsroom.com
+      Title : African Energy Chamber / Press release | Upstream Petroleum Unit Joins Namibia International Energy Conference ( NIEC ) 2026 Amid Namibia Drive for First Oil
+      URL   : https://africanenergychamber.africa-newsroom.com/press/upstream-petroleum-unit-joins-namibia-international-energy-conference-niec-2026-amid-namibias-drive-for-first-oil
+      Query : "green hydrogen" company "final investment decision"
+
+[344] 2026-02-05  |  taxydromos.gr
+      Title : Mega deal στη Λάρισα : Ξεκινά μια από τις μεγαλύτερες ενεργειακές επενδύσεις – Που θα κατασκευαστεί
+      URL   : https://www.taxydromos.gr/thessalia/larisa/1287111/mega-deal-sti-larisa-xekina-mia-apo-tis-megalyteres-energeiakes-ependyseis-poy-tha-kataskeyastei/
+      Query : "green hydrogen" company "final investment decision"
+
+[345] 2026-02-04  |  prnewswire.com
+      Title : PLUG Stockholder Alert : Robbins LLP Reminds Investors of the Class Action Against Plug Power Inc .
+      URL   : https://www.prnewswire.com/news-releases/plug-stockholder-alert-robbins-llp-reminds-investors-of-the-class-action-against-plug-power-inc-302679413.html
+      Query : "green hydrogen" project announced company
+
+[346] 2026-02-04  |  europesun.com
+      Title : CHAR Technologies Licenses High - Temperature Pyrolysis Technology to GazoTech SAS for Entry Into European Markets
+      URL   : http://www.europesun.com/news/278848561/char-technologies-licenses-high-temperature-pyrolysis-technology-to-gazotech-sas-for-entry-into-european-markets
+      Query : "green hydrogen" project announced company
+
+[347] 2026-02-04  |  torontotelegraph.com
+      Title : CHAR Technologies Licenses High - Temperature Pyrolysis Technology to GazoTech SAS for Entry Into European Markets
+      URL   : http://www.torontotelegraph.com/news/278848561/char-technologies-licenses-high-temperature-pyrolysis-technology-to-gazotech-sas-for-entry-into-european-markets
+      Query : "green hydrogen" project announced company
+
+[348] 2026-02-04  |  londonmercury.com
+      Title : CHAR Technologies Licenses High - Temperature Pyrolysis Technology to GazoTech SAS for Entry Into European Markets
+      URL   : http://www.londonmercury.com/news/278848561/char-technologies-licenses-high-temperature-pyrolysis-technology-to-gazotech-sas-for-entry-into-european-markets
+      Query : "green hydrogen" project announced company
+
+[349] 2026-02-04  |  finanznachrichten.de
+      Title : Plug Power , Inc .: Plug Power Completes First Hydrogen Fill for Hynetwork Important Segment in Rotterdam with Delivery of 32 Tons of RFNBO Hydrogen and Custom Infrastructure
+      URL   : https://www.finanznachrichten.de/nachrichten-2026-02/67611835-plug-power-inc-plug-power-completes-first-hydrogen-fill-for-hynetwork-s-important-segment-in-rotterdam-with-delivery-of-32-tons-of-rfnbo-hydrogen-a-399.htm
+      Query : "green hydrogen" project announced company
+
+[350] 2026-02-04  |  wallstreet-online.de
+      Title : Investor Notice : Shareholder Rights Law Firm Robbins LLP Informs Investors of the Plug Power Inc . Securities Class Action Lawsuit
+      URL   : https://www.wallstreet-online.de/nachricht/20452604-investor-notice-shareholder-rights-law-firm-robbins-llp-informs-investors-of-the-plug-power-inc-securities-class-action-lawsuit
+      Query : "green hydrogen" project announced company
+
+[351] 2026-02-04  |  powermag.com
+      Title : Versogen , InSolare Energy Will Advance Electrolyzer Tech in India
+      URL   : https://www.powermag.com/versogen-insolare-energy-will-advance-electrolyzer-tech-in-india/
+      Query : "green hydrogen" electrolyzer company project
+
+[352] 2026-02-04  |  insidermonkey.com
+      Title : Plug Power Inc . ( PLUG ): A Bull Case Theory
+      URL   : https://www.insidermonkey.com/blog/plug-power-inc-plug-a-bull-case-theory-3-1673479/
+      Query : "green hydrogen" electrolyzer company project
+
+[353] 2026-02-03  |  eco-business.com
+      Title : Cross - border clean energy projects are hard – but the returns are worth the pain : Sunseap co - founder Frank Phuan
+      URL   : https://www.eco-business.com/podcasts/cross-border-clean-energy-projects-are-hard-but-the-returns-are-worth-the-pain-sunseap-co-founder-frank-phuan/
+      Query : "green hydrogen" project announced company
+
+[354] 2026-02-02  |  benzinga.com
+      Title : Plug Power Stock Stabilizes After Warsh Fed Nomination Sell - Off - Plug Power ( NASDAQ : PLUG )
+      URL   : https://www.benzinga.com/trading-ideas/movers/26/02/50316244/plug-power-stock-stabilizes-after-warsh-fed-nomination-sell-off
+      Query : "green hydrogen" project announced company
+
+[355] 2026-02-02  |  dailypolitical.com
+      Title : Best Hydrogen Stocks To Follow Now – February 2nd
+      URL   : https://www.dailypolitical.com/2026/02/02/best-hydrogen-stocks-to-follow-now-february-2nd.html
+      Query : "green hydrogen" electrolyzer company project
+
+[356] 2026-02-02  |  itbear.com.cn
+      Title : 南瑞集团 ： 以改革破局 用创新赋能 书写新型电力系统建设新篇章 - 人工智能 - ITBear比尔科技
+      URL   : https://www.itbear.com.cn/html/2026-02/1122541.html
+      Query : "green hydrogen" company expansion new plant
+
+[357] 2026-02-01  |  hellenicshippingnews.com
+      Title : Seeing early shipowner interest in e - methanol offtake – Reolum | Hellenic Shipping News Worldwide
+      URL   : https://www.hellenicshippingnews.com/seeing-early-shipowner-interest-in-e-methanol-offtake-reolum/
+      Query : "green hydrogen" project announced company
+
+[358] 2026-02-01  |  163.com
+      Title : 推动成果落地 激发创新活力
+      URL   : https://www.163.com/dy/article/KKO8FR8S0514R9M0.html
+      Query : "green hydrogen" company expansion new plant
+
+
+======================================================================
+TITLES ONLY (358 articles)
+======================================================================
+001. [2026-05-01] 首席记者谈首季经济｜从  三个样本  看吉林全面振兴的  新质答卷 - 华侨网
+002. [2026-05-01] 首席记者谈首季经济｜从  三个样本  看吉林全面振兴的  新质答卷
+003. [2026-05-01] BlueScope CEO Archibald says takeover bid blew her plan apart | Southern Highland News
+004. [2026-05-01] BlueScope CEO Archibald says takeover bid blew her plan apart | South Coast Register
+005. [2026-04-30] TECHNIP ENERGIES Q1 2026 FINANCIAL RESULTS
+006. [2026-04-30] [ 年报 ] 三旺通信 ( 688618 ): 深圳市三旺通信股份有限公司2025年年度报告摘要 - CFi . CN 中财网
+007. [2026-04-30] Ina Grupa u prvom kvartalu s gubitkom od 2 , 3 milijuna eura
+008. [2026-04-30] 首席记者谈首季经济｜从  三个样本  看吉林全面振兴的  新质答卷
+009. [2026-04-30] Ina skliznula u minus : Prvo tromjesečje zaključila s gubitkom od 2 , 3 milijuna eura
+010. [2026-04-30] 首席记者谈首季经济｜从  三个样本  看吉林全面振兴的  新质答卷 - 千龙网 · 中国首都网
+011. [2026-04-30] 首席记者谈首季经济丨从  三个样本  看吉林全面振兴的  新质答卷 _ 中国网
+012. [2026-04-30] BlueScope CEO Archibald says takeover bid blew her plan apart | Milton Ulladulla Times
+013. [2026-04-30] Smart Power System ( SPS ) Unveils  Smart Power Day 2026 , Deepening Microgrid Resilience Through AI - Driven Dispatching
+014. [2026-04-30] [ 年报 ] 国电南瑞 ( 600406 ): 国电南瑞2025年年度报告摘要 - CFi . CN 中财网
+015. [2026-04-30] Global steelmakers can do much more to green their processes
+016. [2026-04-29] Newfoundland and Labrador budget projects $688M deficit
+017. [2026-04-29] What Really Behind Plug Power 40 % Jump ?
+018. [2026-04-29] Pajarito Powder Appoints CEO to Accelerate Hydrogen Production
+019. [2026-04-29] 首席记者谈首季经济丨从  三个样本  看吉林全面振兴的  新质答卷
+020. [2026-04-28] Sungrow Hosts GRES 2026 , Showcasing Value - Driven Innovation Across Full Energy Scenarios
+021. [2026-04-28] Acwa Power  ın Türkiyedeki 2 gigavatlık yatırımında süreç planlandığı gibi ilerliyor
+022. [2026-04-28] Sungrow Hosts GRES 2026 , Showcasing Value - Driven Innovation Across Full Energy Scenarios
+023. [2026-04-28] Sungrow Hosts GRES 2026 , Showcasing Value - Driven Innovation Across Full Energy Scenarios
+024. [2026-04-28] Sungrow Hosts GRES 2026 , Showcasing Value - Driven Innovation Across Full Energy Scenarios
+025. [2026-04-28] Sungrow Power Supply Co ., Ltd .: Sungrow Hosts GRES 2026 , Showcasing Value - Driven Innovation Across Full Energy Scenarios
+026. [2026-04-28] 上海湾区科创城六年落子成势 ， 硬科技项目诠释  创新浓度  |金山
+027. [2026-04-28] 孔明直播 ：《 4月29日热点信息+个股公告 》_ 中金在线财经号
+028. [2026-04-27] 开局之年看中国 · 遇见不一样的江苏| 南京栖霞这座  国家卓越级智能工厂  看绿氢创新践行  双碳  使命
+029. [2026-04-27] FinanceAsia Achievement Awards 2025 : Behind the financing , private markets & innovation deal winners
+030. [2026-04-26] China - Kenya partnership unlocks geothermal potential of Great Rift Valley
+031. [2026-04-25] ( Hello Africa ) China - Kenya partnership unlocks geothermal potential of Great Rift Valley
+032. [2026-04-25] ( Hello Africa ) China - Kenya partnership unlocks geothermal potential of Great Rift Valley
+033. [2026-04-25] ( Hello Africa ) China - Kenya partnership unlocks geothermal potential of Great Rift Valley
+034. [2026-04-25] ( Hello Africa ) China - Kenya partnership unlocks geothermal potential of Great Rift Valley
+035. [2026-04-24] Peter FitzSimons quotes demeaning  Disneyland  War Memorial putdown as nation marks Anzac Day
+036. [2026-04-24] Petronor and H2SITE Drive Hydrogen Production in Refining with Membrane Reactor Technology
+037. [2026-04-24] 兰石重装 ： 资金占用问题已整改 资金充足全面保障业务发展
+038. [2026-04-24] ATOME announces FID for $665 - MM green hydrogen project in Paraguay
+039. [2026-04-24] How Siemens Energy , A . H . T . Syngas , and Plug Power Are Capitalizing on the Iran Crisis and How You Can Profit From It | 2026 - 04 - 24 | Investing News
+040. [2026-04-24] 今日十大热股 ： 算力租赁 、 绿色电力受热捧 ， 晶科科技满分热度领衔 ， 华电辽能3天3板 、 金螳螂5天5板
+041. [2026-04-23] Düngerpreise explodieren – Biobauern bleiben gelassen
+042. [2026-04-23] TGI Group and AMIRON GROUP Formalize Joint Venture for $1 . 29 Billion Sovereign Digital Infrastructure and Green Energy Ecosystem
+043. [2026-04-23] Green hydrogen at the Port of Klaipėda : construction completion certificate received
+044. [2026-04-23] 辽宁铁岭 以项目提速促发展  向新
+045. [2026-04-23] 辽宁铁岭 以项目提速促发展  向新
+046. [2026-04-22] Upper Afton wind project one step closer to construction
+047. [2026-04-22] TGI Group and AMIRON GROUP Formalize Joint Venture for $1 . 29 Billion Sovereign Digital Infrastructure and Green Energy Ecosystem
+048. [2026-04-22] TGI Group and AMIRON GROUP Formalize Joint Venture for $1 . 29 Billion Sovereign Digital Infrastructure and Green Energy Ecosystem
+049. [2026-04-22] TGI Group and AMIRON GROUP Formalize Joint Venture for $1 . 29 Billion Sovereign Digital Infrastructure and Green Energy Ecosystem
+050. [2026-04-22] Air Products ( APD ) Q4 2024 Earnings Transcript
+051. [2026-04-22] TGI Group and AMIRON GROUP Formalize Joint Venture for $1 . 29 Billion ...
+052. [2026-04-22] TGI Solar Power Group , Inc .: TGI Group and AMIRON GROUP Formalize Joint Venture for $1 . 29 Billion Sovereign Digital Infrastructure and Green Energy Ecosystem
+053. [2026-04-22] Flow batteries hold potential for LDES but industry shows mixed fortunes so far
+054. [2026-04-22] Kvarner u središtu europske energetske i logističke karte . Konferencija Novog lista okuplja vodeće stručnjake
+055. [2026-04-22] At the Heart of Industrial Transformation : HPQ Silicon , Plug Power , and Evonik | 2026 - 04 - 22 | Investing News
+056. [2026-04-22] Directorate change – Chief Financial Officer | Company Announcement
+057. [2026-04-21] SMALL CAP MOVERS : From hydrogen to helium and the deal charging ITM Power towards the £1bn landmark
+058. [2026-04-21] Hydrogen Stocks To Watch Now – April 18th
+059. [2026-04-21] 从  讲远景  到  算细账 ！ 氢能产业迈入系统协同新阶段
+060. [2026-04-21] 耐心资本与金融创新护航氢能产业化
+061. [2026-04-21] 华尔街见闻早餐FM - Radio | 2026年4月21日
+062. [2026-04-21] Kina se godinama pripremala za ovakvu naftnu krizu
+063. [2026-04-21] Kako je Kina izbjegla naftnu krizu
+064. [2026-04-21] Kako je Kina izbjegla naftnu krizu
+065. [2026-04-20] More Talk Of Green Hydrogen And Electrofuels Surfaces In Europe
+066. [2026-04-20] CHAR Tech Closes Acquisition of Elkem Biocarbon Assets in Saguenay , Quebec , Including 62 , 500 tonne Offtake , Facility and IP
+067. [2026-04-20] CHAR Tech Closes Acquisition of Elkem Biocarbon Assets in Saguenay , Quebec , Including 62 , 500 tonne Offtake , Facility and IP
+068. [2026-04-20] Delay in Hydrogen Fuel Cell Truck Launch Highlights Infrastructure and Demand Hurdles
+069. [2026-04-19] Build things again . Why New Zealand should finish what Muldoon started .
+070. [2026-04-19] Is making biofuels from canola and corn the solution to Australia future jet fuel shortages ?
+071. [2026-04-19] 氢能产业迈向规模化发展阶段 四大行业上市公司加速  跑马圈地  _ 东方财富网
+072. [2026-04-18] Three power transmission companies with strong project pipelines
+073. [2026-04-17] SMALL - CAP MOVERS : From hydrogen to helium and the deal charging ITM Power towards the £1bn landmark
+074. [2026-04-17] 山西十五五规划 ： 建设  五大基地  新增装机100GW ， 支持算力设施开展绿电直连 ， 拓展AI+电网 、 新能源 、 煤电应用场景试点示范 。_ 新浪财经 _ 新浪网
+075. [2026-04-17] Avaada Electro Gets SEBI Nod For ₹10 , 000 Crore IPO ; Sonaselection India , Grand Housing Also Cleared
+076. [2026-04-16] 领跑  智造 ， 密码何在 黄石新质生产力的跃升路径
+077. [2026-04-15] Brazil Renewable Energy 2026 : Wind , Solar & H2
+078. [2026-04-15] Energy Vault ( NRGV ): Among the Best AI Energy Stocks to Buy in 2026
+079. [2026-04-15] Australian developer moves ahead with modular green hydrogen production plant
+080. [2026-04-15] Hydrogen sector scaling up rapidly
+081. [2026-04-15] Hydrogen sector scaling up rapidly
+082. [2026-04-14] While the World Fights over Oil , China Has Found an Alternative : It Building  Water - Powered  Airplanes
+083. [2026-04-14] Fortescue to start operations at WA solar - plus - storage hub in 2028
+084. [2026-04-14] Syntholene Energy Corp : Syntholene Energy Signs Site Lease and Receives Construction Permit at Historic Husavik Power Station for Demonstration Facility
+085. [2026-04-13] BMW zaskoczyło świat . Tak wyjątkowy samochód to dla wielu marzenie
+086. [2026-04-12] It Time to Think Big Again
+087. [2026-04-12] What explains India Energy Insecurity
+088. [2026-04-12] Backup to backbone : how China green power forges its new industries
+089. [2026-04-12] How Building More Power Could Transform New Zealand Economy
+090. [2026-04-11] New Zealand Electricity System Explained
+091. [2026-04-11] 新发路观察｜吉林发展的  根  与  叶
+092. [2026-04-11] Xinhua Headlines : Backup to backbone : how China green power forges its new industries
+093. [2026-04-10] Energy Vault Enters Japanese Market with Acquisition of 850 MW Energy Storage Portfolio , Set to Capture One of the World Fastest - Growing Energy Storage Markets
+094. [2026-04-10] The Overnight Report : Seven Days Up ( US Stocks )
+095. [2026-04-10] 林良陽觀點 ： 三星電子營運升溫的訊號 | 林良陽 | 評論
+096. [2026-04-09] Banki zwiększają finansowanie zielonych inwestycji - OZE już 10 % portfela
+097. [2026-04-09] 글로벌 에너지 전문가 영입  히타치에너지코리아 , 강동근 신임 대표 선임
+098. [2026-04-09] GB Energy 40m investment and DESNZ 46 . 5m grant | Company Announcement
+099. [2026-04-09] Nifty , Sensex Give Up Gains on Confusion Over Gulf Ceasefire – Thursday Market Report
+100. [2026-04-09] 佳电股份 ( 000922 ): 2025年年度网上业绩说明会投资者关系活动记录表 - CFi . CN 中财网
+101. [2026-04-09] Australia selects renewable projects for aid scheme
+102. [2026-04-08] Chariot provides corporate overview
+103. [2026-04-07] Oil Market Tensions Spur Botswana - Angola Talks
+104. [2026-04-07] Oiltek to build sustainable aviation fuel plant in Sabah
+105. [2026-04-07] Waaree subsidiary begins operations at 3GW facility in Gujarat
+106. [2026-04-07] Plug Power Stock Is Sliding Tuesday : What Going On ? - Plug Power ( NASDAQ : PLUG )
+107. [2026-04-07] Como o governo Lula deseja fugir do impacto da guerra nas próximas eleies ? E não se tornar vítima dela ?
+108. [2026-04-06] Toward cheaper , cleaner hydrogen production
+109. [2026-04-06] Первый в мире беспилотный самолет на водородном двигателе впервые в мире поднялся в воздух
+110. [2026-04-06] Hydrogen Production Setbacks at Plug Power After DOE Loan Suspension
+111. [2026-04-04] Superfund Site Still On Track To Produce Green Hydrogen
+112. [2026-04-04] Energiewirtschaft : „ Speicher , Netze und erneuerbare Energien sind der bessere Weg
+113. [2026-04-03] RM1 . 6 billion Sabah Sustainable Aviation Fuel production facility
+114. [2026-04-02] On storm - ravaged Vieques , a microgrid builds resilience
+115. [2026-04-02] Metafuels secures Dutch government grant to advance Rotterdam eSAF project
+116. [2026-03-31] Texas saw a $50B future in clean energy . Then the political winds shifted . - Governor Wind Energy Coalition
+117. [2026-03-31] President Cyril Ramaphosa : South Africa Investment Conference
+118. [2026-03-31] Non - lithium ESS technology advances in US , Spain , and Scotland
+119. [2026-03-31] 林良陽觀點 ： 南韓科技產業復甦 ， 敲響台灣半導體領先優勢的警訊 | 林良陽 | 評論
+120. [2026-03-30] 허프포스트코리아
+121. [2026-03-30] Grüner Wasserstoff bleibt graue Theorie : Stahlindustrie setzt auf fossile Alternative
+122. [2026-03-30] 两个市场并重 ， 推进绿色燃料产业可持续发展
+123. [2026-03-30] 纳米比亚专家 ： 中国绿色发展利好非洲能源转型
+124. [2026-03-30] 陇东能源城 从  一油独大  到  多能迸发 - 新华网
+125. [2026-03-29] How clean energy firms are trying to survive the Trump era
+126. [2026-03-29] Trotz Milliarden - Investitionen : Wasserstoff - Hochlauf in NRW hinkt
+127. [2026-03-28] Fusion Fuel Highlights Royal Uranium 2 % NSR on Two Mineral Claims held by the Shea Creek Joint Venture , One of Canada Largest Undeveloped Uranium Projects in the Athabasca Basin
+128. [2026-03-28] Hydrogen Stocks Worth Watching – March 25th
+129. [2026-03-27] E - methane to take off as TES launches SEA - LNG membership | Hellenic Shipping News Worldwide
+130. [2026-03-27] Analyzing Fusion Fuel Green ( NASDAQ : HTOO ) & Siemens ( OTCMKTS : SIEGY )
+131. [2026-03-27] 新政东风起 亿华通能否突围氢能商业化困局 ？ _ 东方财富网
+132. [2026-03-27] This transformer stock surged 70 % in two months . Are the positives priced in ?
+133. [2026-03-26] Trotz Milliarden - Investitionen : Wasserstoff - Hochlauf in NRW hinkt
+134. [2026-03-26] Dusíková past | 18 . 3 . 2026 | Britské listy
+135. [2026-03-26] TIDEWATER RENEWABLES LTD . ANNOUNCES FOURTH QUARTER AND FULL YEAR 2025 RESULTS , OPERATIONAL UPDATE AND 2026 GUIDANCE
+136. [2026-03-25] Octopus Renewables Infrastructure Trust H2 Earnings Call Highlights
+137. [2026-03-25] DAPEK Endüstri Bölgesi için stratejik ortaklık - Son Dakika Ekonomi Haberleri
+138. [2026-03-25] Fusion Fuel Highlights Royal Uranium 2 % NSR on Shea Creek Project , One of Canada Largest Undeveloped Uranium Resources in the Athabasca Basin
+139. [2026-03-25] Hydrogen Stocks Worth Watching – March 25th
+140. [2026-03-25] Questions over deal between AI company Firmus and Tasmania power generator
+141. [2026-03-24] Repsol : Vom Ölgiganten zum Multi - Energie - Pionier – Die Strategie der profitablen Dekarbonisierung
+142. [2026-03-24] India critical minerals push gains pace ; Hindustan Power gets PGE block in MP for exploration
+143. [2026-03-24] India critical minerals push gains pace ; Hindustan Power gets PGE block in MP for exploration
+144. [2026-03-23] Spain completes testing of Europe largest research vanadium BESS – pv magazine International
+145. [2026-03-23] Sungrow Hydrogen Powers Global Green Transition with New Project Shipments Across Three Continents
+146. [2026-03-23] Sungrow Hydrogen Powers Global Green Transition with New Project Shipments Across Three Continents
+147. [2026-03-23] Sungrow Hydrogen Powers Global Green Transition with New Project Shipments Across Three Continents
+148. [2026-03-23] Sungrow Hydrogen Powers Global Green Transition with New Project Shipments Across Three Continents
+149. [2026-03-22] 氢能产业化拐点已至 ？ 最高16亿元奖补撬动万亿市场 行业这些难题待突破 _ 东方财富网
+150. [2026-03-22] A $1 gas pipeline deal fuels debate on Oregon energy future
+151. [2026-03-21] Ветроэнергетика становится ключевым драйвером энергетической трансформации Азербайджана
+152. [2026-03-20] 复洁科技 ： 3月10日接受机构调研 ， 国投证券热点行业春季策略交流会 、 华创证券2026年春季策略会参与 _ 股市要闻 _ 市场 _ 中金在线
+153. [2026-03-20] Çindən Azərbaycana böyükhəcmli  yaşıl sərmayə  lər
+154. [2026-03-19] Delivering A Just And Equitable Transition : Alternatives For Effective And Credible Management Of Shipping Climate Funds
+155. [2026-03-19] Allies of TSN hosts  Desserts and Data Center Discussion March 5 at Richmond Memorial Library
+156. [2026-03-19] CHAR Technologies Announces Closing of Previously Announced Private Placement , Initiation of New Marketing Efforts
+157. [2026-03-19] Demolition of last Northwest aluminum smelter marks end of era
+158. [2026-03-19] Sparc Technologies wird an der Frankfurter Wertpapierbörse gelistet
+159. [2026-03-18] Ecopetrol ( EC ) Q4 2025 Earnings Call Transcript
+160. [2026-03-18] BÖRSE ONLINE – Seit 1987 unterstützt BÖRSE ONLINE jede Woche Anleger bei ihren Investment - Entscheidungen . Zentrale Themen der Berichterstattung sind fundamentale Markt - und Aktienanalysen , Charttechnik , Handelsstrategien sowie verschiedene Trad...
+161. [2026-03-18] Dusíková past | 18 . 3 . 2026 | Britské listy
+162. [2026-03-18] 氢能新政激活重点产业应用 燃料电池汽车 、 绿色氨醇等领域将获益
+163. [2026-03-18] 总投资10亿元 ！ 萧山又一总部项目落地 ！ 得主为金帝系
+164. [2026-03-18] BÖRSE ONLINE – Seit 1987 unterstützt BÖRSE ONLINE jede Woche Anleger bei ihren Investment - Entscheidungen . Zentrale Themen der Berichterstattung sind fundamentale Markt - und Aktienanalysen , Charttechnik , Handelsstrategien sowie verschiedene Trad...
+165. [2026-03-18] EQS - Adhoc : thyssenkrupp nucera gewinnt 300 - MW - Wasserstoffprojekt in Spanien und konkretisiert die Konzernprognose für den Auftragseingang für das GJ 2025 / 26
+166. [2026-03-18] EQS - Adhoc : thyssenkrupp nucera gewinnt 300 - MW - Wasserstoffprojekt in Spanien und konkretisiert die Konzernprognose für den Auftragseingang für das GJ 2025 / 26 ( deutsch ) ()
+167. [2026-03-18] EQS - Adhoc : thyssenkrupp nucera gewinnt 300 - MW - Wasserstoffprojekt in Spanien und konkretisiert die Konzernprognose für den Auftragseingang für das GJ 2025 / 26 ( deutsch ) ()
+168. [2026-03-18] EQS - Adhoc : thyssenkrupp nucera gewinnt 300 - MW - Wasserstoffprojekt in Spanien und konkretisiert die Konzernprognose für den Auftragseingang für das GJ 2025 / 26
+169. [2026-03-18] FinancialContent - The New Industrial Powerhouse : How the Southeast is Defying National Headwinds in 2026
+170. [2026-03-17] First module for green hydrogen production at Petrobrazi refinery , delivered
+171. [2026-03-17] Romania : Oscar - winning director Natalie Mustea ?? to open American (…)
+172. [2026-03-17] Romania :  1 Minute Orchestra  challenges Romanian students to turn recycled (…)
+173. [2026-03-17] Romania : PPC Blue Teams Up with Selgros to Install 100 EV Charging Points (…)
+174. [2026-03-17] Billionaire Mukesh Ambani Reliance Inks $3 Billion Deal To Supply Green Ammonia To Korea Samsung C & T
+175. [2026-03-17] Hydrogen Fuels Zero - emission Bodø - Lofoten Ferry Project – Hydrogen Fuel News
+176. [2026-03-17] 油价飙升 ， 最高16亿奖励  砸  向氢能 ！ 降氢价先降电价 ？ |燃料|电解槽|新能源|电解水
+177. [2026-03-17] 三部门重磅部署 ！ 氢能产业迎来政策窗口期 _ 股市要闻 _ 市场 _ 中金在线
+178. [2026-03-17] Green Hydrogen Powers Local Ammonia Production In Moree – Hydrogen Fuel News
+179. [2026-03-16] Demolition of last Northwest aluminum smelter signals end of an industrial era
+180. [2026-03-16] 三部门部署氢能综合应用试点 ， 将确定5个城市群范围
+181. [2026-03-15] SEG Announced 2025 Annual Results Initiating First Special Dividend Distribution Payout Ratio Reached 88 % Newly Signed Orders Exceeded RMB100 - Billion Mark for the Second Consecutive Year
+182. [2026-03-15] SEG Announced 2025 Annual Results Initiating First Special Dividend Distribution Payout Ratio Reached 88 % Newly Signed Orders Exceeded RMB100 - Billion Mark for the Second Consecutive Year
+183. [2026-03-15] SEG Announced 2025 Annual Results Initiating First Special Dividend Distribution Payout Ratio Reached 88 % Newly Signed Orders Exceeded RMB100 - Billion Mark for the Second Consecutive Year
+184. [2026-03-15] SEG Announced 2025 Annual Results Initiating First Special Dividend Distribution Payout Ratio Reached 88 % Newly Signed Orders Exceeded RMB100 - Billion Mark for the Second Consecutive Year
+185. [2026-03-15] SEG Announced 2025 Annual Results Initiating First Special Dividend Distribution Payout Ratio Reached 88 % Newly Signed Orders Exceeded RMB100 - Billion Mark for the Second Consecutive Year - 3 -
+186. [2026-03-13] Asahi Kasei Launches 1 - MW Alkaline Water Electrolyzer at Finnish Hydrogen Station
+187. [2026-03-13] CIS Liepaja and LSEZ NorSAF to cooperate in developing Green Hydrogen and Sustainable Aviation Fuel projects
+188. [2026-03-13] Why Namibia green energy dream could be a red flag for penguins - Energy Centre
+189. [2026-03-12] Buying Plug Power Taught Me a Costly Lesson
+190. [2026-03-12] Director Dealings | Company Announcement
+191. [2026-03-12] Behind Ithaca decision to end Flock contract
+192. [2026-03-12] MannTek Acquires Insplorion Sensor Business For SEK 5 . 5M – Hydrogen Fuel News
+193. [2026-03-12] SOCAR explores geothermal energy potential in Azerbaijan with U . S . partners – Afghan Isayev ( Exclusive interview )
+194. [2026-03-12] Drugi szok energetyczny : dlaczego Europa nadal nie ma bezpieczeństwa energetycznego
+195. [2026-03-11] Trump announces Reliance investment in new US refinery , Mukesh Ambani firm stays silent
+196. [2026-03-11] Buying Plug Power Taught Me a Costly Lesson
+197. [2026-03-11] Завршена модернизација Рафинерије нафте Ријека
+198. [2026-03-11] Należąca do Grupy MOL chorwacka INA zakończyła modernizację rafinerii w Rijece
+199. [2026-03-11] Rafinerija u Ligi prvaka - najveća investicija koju je Ina realizirala
+200. [2026-03-11] Top Hydrogen Stocks Worth Watching – March 11th
+201. [2026-03-11] Top Hydrogen Stocks Worth Watching – March 11th
+202. [2026-03-11] Agfa - Gevaert Group in 2025 : strong Q4 profitability and free cash flow - good step - up in FY profitability in HealthCare IT and Digital Print & Chemicals
+203. [2026-03-11] Repsol Focuses on US for Short - Term Upstream Growth
+204. [2026-03-10] Delaware Seeks Stronger Economic Ties with India After Trade Mission
+205. [2026-03-10] Delaware courts Indian firms after Guv Matt Meyer India visit
+206. [2026-03-10] Delaware courts Indian firms after Guv Matt Meyer India visit
+207. [2026-03-10] March 10 Business Watch : Syngenta ends paraquat production ; Moderna settles lipid patent case
+208. [2026-03-08] 氢能战略高度再升级 行业出海潮正盛 绿色燃料渗透率或持续增长 _ 证券要闻 _ 财经 _ 中金在线
+209. [2026-03-07] Solar - powered hydrogen plant planned for Mankato
+210. [2026-03-07] 绿色燃料 ， 细分赛道曝光 ， 这些概念股机构扎堆关注
+211. [2026-03-06] Demolition of last Northwest aluminum smelter signals end of an industrial era
+212. [2026-03-06] CHAR Technologies Announces Increase to C$ 3 . 97M and Closing of Book ...
+213. [2026-03-06] CHAR Technologies Announces Increase to C$ 3 . 97M and Closing of Book on Previously Announced Private Placement
+214. [2026-03-06] Envision Energy Completes Largest Non - Project Offshore Syndicated Financing with USD 600 Million Sustainability - Linked Loan
+215. [2026-03-06] Envision Energy Completes Largest Non - Project Offshore Syndicated Financing with USD 600 Million Sustainability - Linked Loan
+216. [2026-03-06] Envision Energy Completes Largest Non - Project Offshore Syndicated Financing with USD 600 Million Sustainability - Linked Loan
+217. [2026-03-06] Envision Energy Completes Largest Non - Project Offshore Syndicated Financing with USD 600 Million Sustainability - Linked Loan
+218. [2026-03-06] Envision Energy Completes Largest Non - Project Offshore Syndicated Financing with USD 600 Million Sustainability - Linked Loan
+219. [2026-03-06] The Hydrogen Stream : BP and Iberdrola near Spain largest H₂ project – pv magazine International
+220. [2026-03-06] Promising Hydrogen Stocks To Watch Now – March 5th
+221. [2026-03-06] FinancialContent - A New Guard and a Greener Bottom Line : Plug Power Pivot to Profitability
+222. [2026-03-06] 3月6日晚间沪深上市公司重大事项公告最新快递 _ 东方财富网
+223. [2026-03-06] 东华科技与再生能源签署20 . 26亿元绿氨项目总承包合同 _ 上市公司 _ 资本市场 _ 财经网
+224. [2026-03-06] 东华科技 ( 002140 ): 东华科技关于与再生绿氢能源 （ 内蒙古 ） 有限公司签署年产80万吨风光氢氨一体化项目一期一阶段绿氨工程EPC总承包合同 - CFi . CN 中财网
+225. [2026-03-06] 两会首提未来能源 ！ 绿电氢能标的梳理
+226. [2026-03-05] Pomerantz Law Firm Announces the Filing of a Class Action Against Plug Power Inc . and Certain Officers
+227. [2026-03-05] Green Hydrogen : Nel ASA Posts Record Order Intake Despite Q4 Losses – Hydrogen Fuel News
+228. [2026-03-05] Joint Venture between bp and Iberdrola reaches final construction phase of largest green hydrogen plant in Spain
+229. [2026-03-05] Promising Hydrogen Stocks To Watch Now – March 5th
+230. [2026-03-05] Waaree Has ₹60 , 000 Crore Order - book but Faces Hurdles in Transmission
+231. [2026-03-04] Plug Power Inc . ( PLUG ) Shares Surge More Than 23 % on Strong Q4 Earnings , New CEO Appointment
+232. [2026-03-04] Plug Power Inc . ( PLUG ) Shares Surge More Than 23 % on Strong Q4 Earnings , New CEO Appointment
+233. [2026-03-04] 롯데정밀화학 , 세계 최초 그린 암모니아 상업 도입
+234. [2026-03-04] Moeve Reaches FID to Begin Construction of Southern Europe ? s Largest Green Hydrogen Project
+235. [2026-03-03] B . C . pulp mill puts green hydrogen to the test
+236. [2026-03-03] EverWind lands financing for Nova Scotia wind and hydrogen projects
+237. [2026-03-03] American investment in Everwind to kickstart buildout of first 4 wind farms
+238. [2026-03-03] EverWind lands more than $240M in financing for N . S . wind and hydrogen projects
+239. [2026-03-03] EverWind lands more than $240M in financing for N . S . wind and hydrogen projects – Winnipeg Free Press
+240. [2026-03-03] EverWind Secures US$175 Million Strategic Investment from Nuveen to Advance Largest Atlantic Canadian Clean Energy Platform
+241. [2026-03-03] EverWind Secures US$175 Million Strategic Investment from Nuveen to Advance Largest Atlantic Canadian Clean Energy Platform
+242. [2026-03-03] EverWind Secures US$175 Million Strategic Investment from Nuveen to Advance Largest Atlantic Canadian Clean Energy Platform
+243. [2026-03-03] Hydrogen outfit in Newfoundland seeks creditor protection
+244. [2026-03-03] Tata Motors to Deploy 40 Green Hydrogen Heavy - Duty Trucks to V . O . Chidambaranar Port – The Indian Awaaz
+245. [2026-03-03] DRIFT Energy , Enapter to Develop Marinized Electrolyzer Technology for Offshore Hydrogen
+246. [2026-03-03] DRIFT Energy , Enapter To Develop Marinized Electrolyzer
+247. [2026-03-02] Vaičiūnas : naujas mokestis gaminantiems vartotojams esminės neigiamos įtakos neturės
+248. [2026-03-02] FinancialContent - The Hydrogen Crossroads : A Deep Dive into Plug Power ( PLUG ) in 2026
+249. [2026-03-02] 中国天楹绿色甲醇项目投产在即 首个里程碑式国际订单落地迎发展新局 _ 科技 _ 行业 _ 中金在线
+250. [2026-03-02] 绿色氢氨醇产业再迎补贴 _ 东方财富网
+251. [2026-03-01] Wie eine Kröte Berlins Industriepolitik ausbremste – und Bayern jetzt profitiert
+252. [2026-03-01] Wie eine Kröte Berlins Industriepolitik ausbremste – und Bayern jetzt profitiert
+253. [2026-03-01] Wie eine Kröte Berlins Industriepolitik ausbremste – und Bayern jetzt profitiert
+254. [2026-03-01] Wie eine Kröte Berlins Industriepolitik ausbremste – und Bayern jetzt profitiert
+255. [2026-03-01] Wie eine Kröte Berlins Industriepolitik ausbremste – und Bayern jetzt profitiert
+256. [2026-03-01] Wie eine Kröte Berlins Industriepolitik ausbremste – und Bayern jetzt profitiert
+257. [2026-03-01] Wie eine Kröte Berlins Industriepolitik ausbremste – und Bayern jetzt profitiert
+258. [2026-03-01] Wie eine Kröte Berlins Industriepolitik ausbremste – und Bayern jetzt profitiert
+259. [2026-03-01] Wie eine Kröte Berlins Industriepolitik ausbremste – und Bayern jetzt profitiert
+260. [2026-03-01] Wie eine Kröte Berlins Industriepolitik ausbremste – und Bayern jetzt profitiert
+261. [2026-03-01] Wie eine Kröte Berlins Industriepolitik ausbremste – und Bayern jetzt profitiert
+262. [2026-03-01] Wie eine Kröte Berlins Industriepolitik ausbremste – und Bayern jetzt profitiert
+263. [2026-03-01] 中国天楹绿色甲醇项目投产在即 首个里程碑式国际订单落地迎发展新局 _ 中华网
+264. [2026-03-01] 每周股票复盘 ： 中国天楹 （ 000035 ） 河内项目扩建获批复产在即 _ 股市要闻 _ 市场 _ 中金在线
+265. [2026-02-27] В Вильнюсе строят водородный завод : первые автобусы на этом топливе - уже осенью
+266. [2026-02-27] Vilniuje dygsta vandenilio gamykla – švarus kuras jau rudenį varys dalį sostinės autobusų
+267. [2026-02-27] Miliardowa inwestycja Hyundai w Korei Południowej . Powstanie miasto przyszłości oparte na AI i wodorze
+268. [2026-02-27] Stock Market Live Feb 27 : Sensex , Nifty set for cautious start amid Iran tensions and weak global cues
+269. [2026-02-27] Homecoming Queen : Mary to begin state visit at Uluru
+270. [2026-02-27] Homecoming Queen : Mary to begin state visit at Uluru
+271. [2026-02-27] Homecoming Queen : Mary to begin state visit at Uluru
+272. [2026-02-27] Homecoming Queen : Mary to begin state visit at Uluru
+273. [2026-02-27] Homecoming Queen : Mary to begin state visit at Uluru
+274. [2026-02-27] Homecoming Queen : Mary to begin state visit at Uluru
+275. [2026-02-27] Homecoming Queen : Mary to begin state visit at Uluru
+276. [2026-02-27] Homecoming Queen : Mary to begin state visit at Uluru
+277. [2026-02-27] Homecoming Queen : Mary to begin state visit at Uluru
+278. [2026-02-27] Homecoming Queen : Mary to begin state visit at Uluru
+279. [2026-02-27] Homecoming Queen : Mary to begin state visit at Uluru
+280. [2026-02-27] Homecoming Queen : Mary to begin state visit at Uluru
+281. [2026-02-27] Homecoming Queen : Mary to begin state visit at Uluru
+282. [2026-02-27] Homecoming Queen : Mary to begin state visit at Uluru
+283. [2026-02-27] 超级红利风口来了 ， 中国企业如何摘取又一个  工业皇冠上的明珠 ？- 钛媒体官方网站
+284. [2026-02-26] From the ashes , emerges a green idea at Brahmapuram
+285. [2026-02-25] Can Utility Global Change India Steel Future ?
+286. [2026-02-25] Grüner Treibstoff aus Hallein wird mit 100 Mio . Euro gefördert
+287. [2026-02-25] A fantástica fábrica de produtos financeiros sem lastro real criada por Daniel Vorcaro e o seu Banco Máster
+288. [2026-02-25] 公告精选 ： 海光信息一季度净利润同比预增23 % 42 %； 川金诺提示风险
+289. [2026-02-24] UP signs MoUs for data centre , township in NCR | Noida News
+290. [2026-02-24] Plug Power ( PLUG ) Stock Hovers Near $1 . 84 Amid Cash Burn Concerns , Awaits Q4 2025 Earnings on March 2 , 2026
+291. [2026-02-24] From Water to Watts : How Electrolyzers and Fuel Cells Enable the Hydrogen Economy
+292. [2026-02-23] Pomerantz LLP Moves to File Class Action Lawsuit Against Plug Power ...
+293. [2026-02-23] Plug Power Stock : Dead , or a Future Clean - Energy Beast in the Making ?
+294. [2026-02-23] Hydrogen Stocks Worth Watching – February 20th
+295. [2026-02-20] Pomerantz LLP Brings Class Action Against Plug Power Inc .– PLUG
+296. [2026-02-20] HIF Global and German eFuel One GmbH sign HoA for e - methanol offtake
+297. [2026-02-20] Avslöjar : Regeringen ökar fossilexport – efter lobbykampanj
+298. [2026-02-20] Pomerantz Law Firm Announces the Filing of a Class Action Against Plug Power Inc . and Certain Officers
+299. [2026-02-20] Wind - hydrogen : N . L . to chase companies for overdue fees
+300. [2026-02-19] Attorney General sues Trump Administration over selective energy investment terminations
+301. [2026-02-19] Acquisition Funding of Oil Production in Angola | Company Announcement
+302. [2026-02-19] Macquarie , Blackstone among bidders for Welspun green arm
+303. [2026-02-18] Utah  Gigasite  Data Center Contemplates Solar - Storage Baseload Addition
+304. [2026-02-18] Feb . 17 Business Watch : A California soda ash plant to close ; Current Chemicals launches from GE Lighting
+305. [2026-02-18] Stock Market live updates 18th February 2026 : Stock to buy today : Astral ( ₹1 , 646 ) – BUY
+306. [2026-02-17] Przedsiębiorcy apelują do radnych . Chcą odblokowania projektu Hydro Sanok
+307. [2026-02-16] Pomerantz LLP Announces The Filing of a Class Action Lawsuit Against ...
+308. [2026-02-16] Green Hydrogen in Africa : What Will It Take to Deliver Jobs ?
+309. [2026-02-15] Pomerantz LLP Announces Securities Class Action Litigation Against ...
+310. [2026-02-14] Acwa Power launches commercial operations at 501MWh Uzbek BESS project
+311. [2026-02-14] Acwa Power launches commercial operations at 501MWh Uzbek BESS project
+312. [2026-02-14] Acwa Power launches commercial operations at 501MWh Uzbek BESS project
+313. [2026-02-13] Plug Power Inc . ( PLUG ): Strategic Moves in Green Hydrogen and Governance
+314. [2026-02-13] Top Hydrogen Stocks To Follow Now – February 13th
+315. [2026-02-12] Oil & Gas In 2026 : The Next Chapter In The Energy Economy
+316. [2026-02-12] Revera Energy Secures $150M Facility Upsize to Accelerate Multi - Gigawatt Renewable Development Pipeline
+317. [2026-02-11] Louisiana bets big on  blue ammonia . Communities along Cancer Alley brace for the cost .
+318. [2026-02-11] IEA calls for export credit support as green hydrogen struggles to scale
+319. [2026-02-11] Louisiana bets big on  blue ammonia . Communities along Cancer Alley brace for the cost .
+320. [2026-02-11] Relief  as industrial megaproject in Chile that threatened world darkest skies is cancelled – Physics World
+321. [2026-02-11] Metacon publishes Year - end report for 2025
+322. [2026-02-11] Pomerantz Law Firm Announces The Filing of a Class Action Against Plug ...
+323. [2026-02-10] Climate Change and Energy :   World Leaders in Turmoil
+324. [2026-02-10] Oil & Gas in 2026 : The Next Chapter in the Energy Economy | Hellenic Shipping News Worldwide
+325. [2026-02-10] Pomerantz LLP Announces Commencement of Class Action Litigation Against ...
+326. [2026-02-10] Tak powstaje świat bez zasad . Ekonomista : Kupujemy taniej , a potem się dziwimy
+327. [2026-02-09] Logistics , Green Hydrogen , And Manufacturing : Investment Considerations In The Suez Canal Economic Zone | DLA Piper
+328. [2026-02-09] Pomerantz LLP Announces The Filing of a Class Action Against Plug Power ...
+329. [2026-02-09] Stocks to Watch , today : Reliance , Belrise , Bajel , Anant Raj , Stallion India , Go Digit
+330. [2026-02-09] Pomerantz LLP Announces Commencement of Class Action Lawsuit Against ...
+331. [2026-02-09] NĚMECKO : Tlak zelené ideologie pokračuje . - Neviditelný pes
+332. [2026-02-09] 关于福建省2025年国民经济和社会发展计划执行情况与2026年国民经济和社会发展计划草案的报告
+333. [2026-02-09] 政府工作报告 _ 本网独家 _ 新闻 _
+334. [2026-02-08] Pomerantz LLP Announces Securities Class Action Litigation Against ...
+335. [2026-02-08] Pomerantz LLP Announces Commencement of Class Action Against Plug Power ...
+336. [2026-02-08] New South Caucasus - Middle East Peace Pipelines : Azeri - UAE Cooperation
+337. [2026-02-07] Pomerantz LLP Announces Securities Class Action Lawsuit Against Plug ...
+338. [2026-02-06] Governor Strategies to Align Economic Development and Energy Planning
+339. [2026-02-06] 两会丨聚焦 攻坚七项工作 提升高质量发展能级 - 新闻中心 - 内蒙古新闻网
+340. [2026-02-05] Quick Takes of the Week to February 6
+341. [2026-02-05] Polacy przejmują firmy z Niemiec i united states . Mówi się o potężnych kwotach
+342. [2026-02-05] Singapore Meranti Green Steel secures offtake for Duqm HBI plant
+343. [2026-02-05] African Energy Chamber / Press release | Upstream Petroleum Unit Joins Namibia International Energy Conference ( NIEC ) 2026 Amid Namibia Drive for First Oil
+344. [2026-02-05] Mega deal στη Λάρισα : Ξεκινά μια από τις μεγαλύτερες ενεργειακές επενδύσεις – Που θα κατασκευαστεί
+345. [2026-02-04] PLUG Stockholder Alert : Robbins LLP Reminds Investors of the Class Action Against Plug Power Inc .
+346. [2026-02-04] CHAR Technologies Licenses High - Temperature Pyrolysis Technology to GazoTech SAS for Entry Into European Markets
+347. [2026-02-04] CHAR Technologies Licenses High - Temperature Pyrolysis Technology to GazoTech SAS for Entry Into European Markets
+348. [2026-02-04] CHAR Technologies Licenses High - Temperature Pyrolysis Technology to GazoTech SAS for Entry Into European Markets
+349. [2026-02-04] Plug Power , Inc .: Plug Power Completes First Hydrogen Fill for Hynetwork Important Segment in Rotterdam with Delivery of 32 Tons of RFNBO Hydrogen and Custom Infrastructure
+350. [2026-02-04] Investor Notice : Shareholder Rights Law Firm Robbins LLP Informs Investors of the Plug Power Inc . Securities Class Action Lawsuit
+351. [2026-02-04] Versogen , InSolare Energy Will Advance Electrolyzer Tech in India
+352. [2026-02-04] Plug Power Inc . ( PLUG ): A Bull Case Theory
+353. [2026-02-03] Cross - border clean energy projects are hard – but the returns are worth the pain : Sunseap co - founder Frank Phuan
+354. [2026-02-02] Plug Power Stock Stabilizes After Warsh Fed Nomination Sell - Off - Plug Power ( NASDAQ : PLUG )
+355. [2026-02-02] Best Hydrogen Stocks To Follow Now – February 2nd
+356. [2026-02-02] 南瑞集团 ： 以改革破局 用创新赋能 书写新型电力系统建设新篇章 - 人工智能 - ITBear比尔科技
+357. [2026-02-01] Seeing early shipowner interest in e - methanol offtake – Reolum | Hellenic Shipping News Worldwide
+358. [2026-02-01] 推动成果落地 激发创新活力
+
+
+[18:04:49] ======================================================================
+[18:04:49] SUMMARY
+[18:04:49] ======================================================================
+[18:04:49] 
+Total unique articles : 358
+[18:04:49] Date window          : 90 days
+[18:04:49] Queries run          : 12
+[18:04:49] 
+Top 15 sources:
+[18:04:49]     13  pr-inside.com
+[18:04:49]     10  manilatimes.net
+[18:04:49]      8  baijiahao.baidu.com
+[18:04:49]      8  hydrogenfuelnews.com
+[18:04:49]      6  finanznachrichten.de
+[18:04:49]      6  stcn.com
+[18:04:49]      5  163.com
+[18:04:49]      5  dailypolitical.com
+[18:04:49]      5  finance.eastmoney.com
+[18:04:49]      5  themarketsdaily.com
+[18:04:49]      5  prnewswire.com
+[18:04:49]      4  cfi.net.cn
+[18:04:49]      4  finance.yahoo.com
+[18:04:49]      4  investegate.co.uk
+[18:04:49]      4  newswire.co.nz
+[18:04:49] 
+Articles by month:
+[18:04:49]   2026-05  →  4
+[18:04:49]   2026-04  →  111
+[18:04:49]   2026-03  →  149
+[18:04:49]   2026-02  →  94
+[18:04:49] 
+Done. Full results saved to: gdelt_test_results.txt
+[18:04:49] ======================================================================

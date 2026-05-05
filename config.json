@@ -1,9 +1,7 @@
 {
   "ai_provider": "mistral",
-  "ai_api_key": "B6StVQcmAJb3RQEBrMbKbTGWbteamjZP",
-  "ai_model": "mistral-small-latest",
-
-  "excel_file": "Green_Hydrogen_Tracker.xlsx",
+  "ai_model": "gpt-4o-mini",
+  "excel_file": "Database.xlsx",
   "excel_sheet_name": "Green Hydrogen Projects",
   "excel_title": "Green Hydrogen Projects (Includes Green Hydrogen Derivatives Projects)",
   "raw_article_file": "raw_articles.txt",
@@ -11,9 +9,6 @@
   "max_article_text_chars": 12000,
   "min_article_text_chars": 200,
   "min_fallback_text_chars": 500,
-
-  
-
   "keywords": [
     "green hydrogen project announcement",
     "green hydrogen plant construction",
@@ -24,17 +19,14 @@
   "max_articles_per_keyword": 5,
   "days_back": 1,
   "request_delay_seconds": 2,
-
   "prompt_schema": {
     "persona": "You are a senior green hydrogen industry analyst specializing in project intelligence.",
     "task": "Carefully read the article below and extract every available data point about the green hydrogen project described.",
-
     "output_instructions": [
       "Return ONLY valid JSON with the exact keys listed in fields.",
       "Use null for missing values — never guess or invent data.",
       "Do not add any explanation, markdown formatting, or backticks."
     ],
-
     "fields": [
       {
         "key": "project_name",
@@ -133,7 +125,6 @@
         "description": "Boolean. Set to false ONLY if the article is entirely unrelated to green hydrogen production, derivatives, or infrastructure. Otherwise always true."
       }
     ],
-
     "rules": [
       "NEVER use 'Unspecified' as a value — use null instead; the system handles nulls correctly.",
       "If a capacity conversion was performed, document it in the comments field.",
@@ -142,10 +133,8 @@
       "If electrolyzer capacity in GW is given, convert to MW in the electrolyzer_capacity_mw field.",
       "green_h2_capacity_mtpa should reflect HYDROGEN output only, not ammonia or other derivatives."
     ],
-
     "article_template": "Article URL: {url}\nArticle Title: {title}\n\nArticle Text:\n{text}"
   },
-
   "excel_columns": [
     "Project ID",
     "Project Name",
@@ -187,7 +176,6 @@
     "Article URL",
     "Last Updated"
   ],
-
   "country_to_region": {
     "Argentina": "Americas",
     "Brazil": "Americas",
@@ -275,7 +263,6 @@
     "Senegal": "Africa",
     "Djibouti": "Africa"
   },
-
   "additional_sources": [
     "https://www.h2bulletin.com/",
     "https://www.hydrogeninsight.com/",
@@ -288,9 +275,27 @@
     "https://fuelcellsworks.com/",
     "https://www.h2-view.com/"
   ],
-
   "duplicate_detection": {
     "fuzzy_match_threshold": 85,
-    "match_on_fields": ["project_name", "company", "country", "location"]
-  }
+    "match_on_fields": [
+      "project_name",
+      "company",
+      "country",
+      "location"
+    ]
+  },
+  "search_provider": "newsapi",
+  "use_openai_search": true,
+  "use_gnews": false,
+  "use_gdelt": false,
+  "domain_blocklist": [
+    "newjerseytelegraph.com",
+    "californiatelegraph.com",
+    "hawaiitelegraph.com",
+    "tennesseedaily.com",
+    "pr-inside.com",
+    "bignewsnetwork.com",
+    "itnewsonline.com"
+  ],
+  "domain_sourcelist": []
 }

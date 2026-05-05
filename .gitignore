@@ -1,0 +1,4 @@
+.env
+*.xlsx
+node_modules/
+claude/
